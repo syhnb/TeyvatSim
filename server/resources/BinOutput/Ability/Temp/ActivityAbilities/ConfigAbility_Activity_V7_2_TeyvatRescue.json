@@ -1,0 +1,60 @@
+[
+  {
+    "Default": {
+      "isDynamicAbility": true,
+      "abilityMixins": [
+        {
+          "$type": "AttachModifierToGlobalValueMixin",
+          "removeAppliedModifier": true,
+          "BHOPIMCBHNH": true,
+          "DMMGGANFIBI": true,
+          "globalValueKey": "SGV_TeyvatRescue_Invincible",
+          "globalValueTarget": "Team",
+          "actorIceSubHurtDelta": -1,
+          "modifierNameSteps": [
+            "Blank",
+            "InvincibleModifier"
+          ],
+          "valueSteps": [
+            -0.5,
+            0.5,
+            1.5
+          ],
+          "MCKDGMIPCGB": true
+        }
+      ],
+      "abilityName": "ActivityAbility_V7_2_TeyvatRescue_Invincible",
+      "LKLPDIMKLKI": {
+        "isLimitedProperties": true,
+        "elementDurability": 100,
+        "IAKPBCLBNKF": -1,
+        "minus_one": -1
+      },
+      "modifiers": {
+        "Blank": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "IAKPBCLBNKF": -1,
+          "minus_one": -1
+        },
+        "InvincibleModifier": {
+          "isLimitedProperties": true,
+          "elementDurability": 100,
+          "state": "Invincible",
+          "IAKPBCLBNKF": -1,
+          "NDJFACCPAGC": [
+            {
+              "$type": "AttachAbilityStateResistance",
+              "canBeHandledOnRecover": true,
+              "resistanceListID": 11002,
+              "durationRatio": 1,
+              "actorIceSubHurtDelta": -1,
+              "doOffStage": false
+            }
+          ],
+          "minus_one": -1
+        }
+      }
+    }
+  }
+]
