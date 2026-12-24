@@ -1,0 +1,106 @@
+{
+  "rewardIdList": [
+    176199
+  ],
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "titleTextMapHash": 1619317559,
+  "specialShowRewardId": [
+    29031
+  ],
+  "descTextMapHash": 515180150,
+  "id": 76199,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7619901,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7619901,
+            0
+          ]
+        }
+      ],
+      "mainId": 76199,
+      "descTextMapHash": 4180610636
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_15870:1849.176,229.446,10408.200]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7619902,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7619901,
+            0
+          ]
+        }
+      ],
+      "mainId": 76199,
+      "exclusivePlaceList": [
+        36060655
+      ],
+      "descTextMapHash": 3807037132
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_15871:1844.911,221.253,10439.670]",
+          "10"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7619903,
+      "finishCond": [
+        {
+          "count": 4,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            121547,
+            0
+          ]
+        }
+      ],
+      "mainId": 76199,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_DEL_PACK_ITEM",
+          "param": [
+            "121547",
+            "999"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133606265",
+            "0"
+          ]
+        }
+      ],
+      "exclusivePlaceList": [
+        36060655
+      ],
+      "subIdSet": 7619903,
+      "descTextMapHash": 2779761388,
+      "finishParent": true
+    }
+  ]
+}

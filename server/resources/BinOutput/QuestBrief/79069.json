@@ -1,0 +1,107 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 682143327,
+  "id": 79069,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7906901,
+      "finishCond": [
+        {
+          "param_str": "Q7906901",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79069
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906902,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7906901,
+            0
+          ]
+        }
+      ],
+      "mainId": 79069,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "100",
+            "610001003"
+          ]
+        }
+      ],
+      "npcId": [
+        21522
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN"
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906901"
+          ]
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906903,
+      "finishCond": [
+        {
+          "param_str": "Q7906903",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "Q7906903fail",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_TEAM_DEAD",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79069,
+      "npcId": [
+        21522
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "finishParent": true
+    }
+  ]
+}

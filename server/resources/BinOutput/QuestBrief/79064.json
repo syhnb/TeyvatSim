@@ -1,0 +1,413 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 2241840839,
+  "id": 79064,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906401,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7906219,
+            3
+          ]
+        },
+        {
+          "param_str": "Q7906401",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "npcId": [
+        21544,
+        21550
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 1843443380
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906402,
+      "finishCond": [
+        {
+          "param_str": "Q7906402",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7906217,
+            3
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "npcId": [
+        21550
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 1944398660
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906403,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7906403,
+            0
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906402"
+          ]
+        }
+      ],
+      "npcId": [
+        21473,
+        21439,
+        21544
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 1015713284
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906404,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7906401,
+            0
+          ]
+        },
+        {
+          "param_str": "Q7906404",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906401"
+          ]
+        }
+      ],
+      "npcId": [
+        21473
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 824053484
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 7,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906405,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7906221,
+            3
+          ]
+        },
+        {
+          "param_str": "Q7906405",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "610001049"
+          ]
+        }
+      ],
+      "npcId": [
+        21550
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 112354212
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 10,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906406,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7906406,
+            0
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906405"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "100",
+            "610001035"
+          ]
+        }
+      ],
+      "npcId": [
+        21473
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 3190909916
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 11,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906407,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7906221,
+            3
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 2582198948,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 9,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906405"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906409"
+          ]
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906408,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7906407,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "Q7906408fail",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906405"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "100",
+            "610001035"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906409"
+          ]
+        }
+      ],
+      "npcId": [
+        21545
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 990812124
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906409,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7906405,
+            2
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 2522141564
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906410,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7906408,
+            0
+          ]
+        },
+        {
+          "param_str": "Q7906410",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7906401",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906401"
+          ]
+        }
+      ],
+      "npcId": [
+        21550
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 4065431084
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906411,
+      "finishCond": [
+        {
+          "param_str": "Q7906411",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7906219,
+            3
+          ]
+        }
+      ],
+      "mainId": 79064,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "610001057"
+          ]
+        }
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 1886800468
+    }
+  ]
+}

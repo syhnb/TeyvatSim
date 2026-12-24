@@ -1,0 +1,604 @@
+{
+  "rewardIdList": [
+    105013
+  ],
+  "LCBNMMFPDFH": true,
+  "HGFFNBIGPJK": true,
+  "chapterId": 1503,
+  "series": 5009,
+  "suggestTrackMainQuestList": [
+    5014
+  ],
+  "titleTextMapHash": 32980983,
+  "descTextMapHash": 103199606,
+  "id": 5013,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_85:-1831.817,59.213,8941.249]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 1,
+      "IHOOIFBLPJK": 1771096645,
+      "subId": 501301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE",
+          "param": [
+            20238,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "descTextMapHash": 2494430036
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[20238_86:-2368.792,216.945,8988.826]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "order": 2,
+      "subId": 501302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ABYSS_WAR_LIMIT_REIGON_STATE_EQUAL",
+          "param": [
+            20238015,
+            3
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "descTextMapHash": 679415668
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_86:-2368.792,216.945,8988.826]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 3,
+      "IHOOIFBLPJK": 2887411541,
+      "subId": 501303,
+      "finishCond": [
+        {
+          "param_str": "501303",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1001",
+            "-12,-12"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LEVEL_STATE",
+          "param": [
+            "22",
+            "4"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LIMIT_REGION_STATE",
+          "param": [
+            "20238015",
+            "4"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1004",
+            "1,1"
+          ]
+        }
+      ],
+      "descTextMapHash": 3567699668
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_87:-2191.163,172.000,8638.616]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "order": 5,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "501309"
+          ]
+        }
+      ],
+      "subId": 501304,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ABYSS_WAR_LIMIT_REIGON_STATE_EQUAL",
+          "param": [
+            20238018,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20238,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "20238",
+            "220238034,1"
+          ]
+        }
+      ],
+      "descTextMapHash": 3777878868
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_88:-2195.430,172.000,8601.220]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 6,
+      "IHOOIFBLPJK": 383316509,
+      "subId": 501305,
+      "finishCond": [
+        {
+          "param_str": "501305",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1001",
+            "-25,-18"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LEVEL_STATE",
+          "param": [
+            "23",
+            "4"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LIMIT_REGION_STATE",
+          "param": [
+            "20238018",
+            "4"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1004",
+            "1,1"
+          ]
+        }
+      ],
+      "descTextMapHash": 10677204
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_89:-1707.495,51.228,8200.341,0.000,130.798,0.000]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "order": 8,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "501312"
+          ]
+        }
+      ],
+      "subId": 501306,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ABYSS_WAR_LIMIT_REIGON_STATE_EQUAL",
+          "param": [
+            20238017,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20238,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "descTextMapHash": 4047876084
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_90:-1674.432,49.624,8167.248]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 9,
+      "IHOOIFBLPJK": 2774091285,
+      "subId": 501307,
+      "finishCond": [
+        {
+          "param_str": "501307",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1005",
+            "-2,-2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1006",
+            "-2,-2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1001",
+            "-15,-15"
+          ]
+        }
+      ],
+      "descTextMapHash": 70367892
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_133:-1665.806,49.534,8161.581]",
+          "20"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 11,
+      "IHOOIFBLPJK": 3227560669,
+      "subId": 501308,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            501308,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LIMIT_REGION_STATE",
+          "param": [
+            "20238017",
+            "4"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LEVEL_STATE",
+          "param": [
+            "24",
+            "4"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_FINISH_ABYSS_WAR_ACCOUNT_PERFORMANCE"
+        },
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LIMIT_REGION_STATE",
+          "param": [
+            "20238001",
+            "4"
+          ]
+        }
+      ],
+      "npcId": [
+        1095
+      ],
+      "descTextMapHash": 1773241916
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[20238_394:-2343.142,220.238,8953.252,0.000,68.397,0.000]",
+          "20"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "IHOOIFBLPJK": 3102244669,
+      "subId": 501309,
+      "finishCond": [
+        {
+          "param_str": "501309",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LIMIT_REGION_STATE",
+          "param": [
+            "20238022",
+            "4"
+          ]
+        }
+      ],
+      "descTextMapHash": 3444593172
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_91:-1865.233,59.441,8978.053]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 12,
+      "IHOOIFBLPJK": 172575605,
+      "subId": 501310,
+      "finishCond": [
+        {
+          "param_str": "501310",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "descTextMapHash": 828075884
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[20238_143:-1861.999,59.441,8971.704,0.000,337.189,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 13,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "501310"
+          ]
+        }
+      ],
+      "subId": 501311,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            501311,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20238,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_SCENE_TAG",
+          "param": [
+            "3",
+            "1567"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CLEAR_PERSISTENT_DUNGEON_SCENE",
+          "param": [
+            "20238"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "501302",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_LOCK_POINT",
+          "param": [
+            "3",
+            "1358"
+          ]
+        }
+      ],
+      "descTextMapHash": 1644786548,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 20238,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[20238_393:-2185.569,177.951,8513.710]",
+          "20"
+        ]
+      },
+      "isRewind": true,
+      "order": 7,
+      "IHOOIFBLPJK": 2572838437,
+      "subId": 501312,
+      "finishCond": [
+        {
+          "param_str": "501312",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_ABYSS_WAR_LIMIT_REGION_STATE",
+          "param": [
+            "20238023",
+            "4"
+          ]
+        }
+      ],
+      "descTextMapHash": 1244487652
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 10,
+      "subId": 501313,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            501307,
+            3
+          ]
+        }
+      ],
+      "mainId": 5013,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1002",
+            "1",
+            "150,150",
+            "-300,-200"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1004",
+            "1",
+            "1,1",
+            "0,0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_ABYSS_WAR_ACCOUNT_DATA",
+          "param": [
+            "1003",
+            "1",
+            "2880,2880",
+            "-2880,-2880"
+          ]
+        }
+      ],
+      "descTextMapHash": 3310728956
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 31196455,
+  "id": 73262,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7326201,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7326202,
+            0
+          ]
+        }
+      ],
+      "mainId": 73262,
+      "npcId": [
+        422202
+      ],
+      "descTextMapHash": 1177000428
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7326202,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7326202,
+            0
+          ]
+        }
+      ],
+      "mainId": 73262,
+      "npcId": [
+        422202
+      ],
+      "descTextMapHash": 941399420
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7326201"
+          ]
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7326203,
+      "finishCond": [
+        {
+          "param_str": "Q7326203_fin",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "Q7326203_fail",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 73262,
+      "npcId": [
+        422202
+      ],
+      "descTextMapHash": 1509605636
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7326204,
+      "finishCond": [
+        {
+          "param_str": "201",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133304153,
+            153011
+          ]
+        }
+      ],
+      "mainId": 73262,
+      "npcId": [
+        422202
+      ],
+      "descTextMapHash": 1293707372,
+      "finishParent": true
+    }
+  ]
+}

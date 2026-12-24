@@ -1,0 +1,107 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 426750903,
+  "id": 79068,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906801,
+      "finishCond": [
+        {
+          "param_str": "Q7906801",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79068,
+      "DMCMNPLMCKL": "QUEST_HIDDEN"
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7906801"
+          ]
+        }
+      ],
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906802,
+      "finishCond": [
+        {
+          "param_str": "Q7906802",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "Q7906802fail",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_TEAM_DEAD",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79068,
+      "npcId": [
+        21518
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7906803,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7906803,
+            0
+          ]
+        }
+      ],
+      "mainId": 79068,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "100",
+            "610001067"
+          ]
+        }
+      ],
+      "npcId": [
+        21518
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN"
+    }
+  ]
+}

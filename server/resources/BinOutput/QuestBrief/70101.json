@@ -1,0 +1,133 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 3520689695,
+  "descTextMapHash": 2530417230,
+  "id": 70101,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7010101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7010102,
+            0
+          ]
+        }
+      ],
+      "mainId": 70101
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 9,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_PARENT_QUEST"
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7010102,
+      "finishCond": [
+        {
+          "param_str": "13300814201",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "13300814202",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 70101
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7010103,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7010104,
+            0
+          ]
+        }
+      ],
+      "mainId": 70101
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7010104,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7010104,
+            0
+          ]
+        }
+      ],
+      "mainId": 70101,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133008229,2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133008280,2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133008653,2"
+          ]
+        }
+      ]
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 10,
+      "subId": 7010105,
+      "finishCond": [
+        {
+          "param_str": "13300813901",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 70101,
+      "descTextMapHash": 369713804,
+      "finishParent": true
+    }
+  ]
+}

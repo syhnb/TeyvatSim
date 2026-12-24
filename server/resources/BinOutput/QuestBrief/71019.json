@@ -1,0 +1,105 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 2623988727,
+  "descTextMapHash": 1970518862,
+  "id": 71019,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 1004,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1006"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7101901,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7101901,
+            0
+          ]
+        }
+      ],
+      "mainId": 71019,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133104675"
+          ]
+        }
+      ],
+      "descTextMapHash": 1454040668
+    },
+    {
+      "guide": {
+        "guideScene": 1004,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1006"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7101902,
+      "finishCond": [
+        {
+          "param_str": "71019_2",
+          "count": 1,
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7101902,
+            0
+          ]
+        }
+      ],
+      "mainId": 71019,
+      "descTextMapHash": 4032530292
+    },
+    {
+      "guide": {
+        "guideScene": 1004,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1006"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7101903,
+      "finishCond": [
+        {
+          "param_str": "71019_2",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            35801,
+            0
+          ]
+        }
+      ],
+      "mainId": 71019,
+      "descTextMapHash": 204657620,
+      "finishParent": true
+    }
+  ]
+}

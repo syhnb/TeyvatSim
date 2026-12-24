@@ -1,0 +1,219 @@
+{
+  "type": "IQ",
+  "titleTextMapHash": 1848958879,
+  "taskId": 25003,
+  "descTextMapHash": 1272338086,
+  "id": 21033,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "2016"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 2103301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2103301,
+            0
+          ]
+        }
+      ],
+      "mainId": 21033,
+      "npcId": [
+        2016
+      ],
+      "descTextMapHash": 1761485804
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q2103302",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 2103302,
+      "finishCond": [
+        {
+          "param_str": "Q2103302",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21033,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133106031",
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        2016
+      ],
+      "descTextMapHash": 1771448860
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q2103302",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 3,
+      "subId": 2103303,
+      "finishCond": [
+        {
+          "param_str": "Q2103303",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21033,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133106032",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133106101",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        2016
+      ],
+      "descTextMapHash": 3208652572
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "2016"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 2103304,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            2103304,
+            0
+          ]
+        }
+      ],
+      "mainId": 21033,
+      "npcId": [
+        2016
+      ],
+      "descTextMapHash": 2064315308
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 2103305,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2103303,
+            0
+          ]
+        }
+      ],
+      "mainId": 21033,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133106032",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 3058234060
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "2016"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 5,
+      "subId": 2103306,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2103306,
+            0
+          ]
+        }
+      ],
+      "mainId": 21033,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_DAILY_TASK",
+          "param": [
+            "25003"
+          ]
+        }
+      ],
+      "npcId": [
+        2016
+      ],
+      "descTextMapHash": 514787148,
+      "finishParent": true
+    }
+  ]
+}

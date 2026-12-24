@@ -1,0 +1,128 @@
+{
+  "LCBNMMFPDFH": true,
+  "type": "IQ",
+  "HGFFNBIGPJK": true,
+  "titleTextMapHash": 2269605647,
+  "taskId": 44100,
+  "descTextMapHash": 2138355670,
+  "id": 25036,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 2503601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            2503601,
+            0
+          ]
+        }
+      ],
+      "mainId": 25036,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNIQUE_RANDOM_QUEST_VAR",
+          "param": [
+            "1,2,3",
+            "1",
+            "6"
+          ]
+        }
+      ],
+      "descTextMapHash": 149954060
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "6019"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 2503602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2503601,
+            0
+          ]
+        }
+      ],
+      "mainId": 25036,
+      "npcId": [
+        6019
+      ],
+      "exclusivePlaceList": [
+        350113
+      ],
+      "descTextMapHash": 1596321308
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "6019"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 2503603,
+      "finishCond": [
+        {
+          "param_str": "2503623,2503624,2503625",
+          "type": "QUEST_CONTENT_COMPLETE_ANY_TALK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 25036,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_DAILY_TASK",
+          "param": [
+            "44100"
+          ]
+        }
+      ],
+      "npcId": [
+        6019
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "exclusivePlaceList": [
+        350113
+      ],
+      "descTextMapHash": 2055267148,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 2503604,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_VAR_GREATER",
+          "param": [
+            4,
+            2
+          ]
+        }
+      ],
+      "mainId": 25036,
+      "descTextMapHash": 1999781508
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "type": "IQ",
+  "titleTextMapHash": 2057248351,
+  "taskId": 41300,
+  "descTextMapHash": 623435718,
+  "id": 22043,
+  "subQuests": [
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_UI",
+        "param": [
+          "3182"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 2204301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2204301,
+            0
+          ]
+        }
+      ],
+      "mainId": 22043,
+      "npcId": [
+        3182
+      ],
+      "descTextMapHash": 3826310764
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_UI",
+        "param": [
+          "3182"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 2204302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            2204301,
+            0
+          ]
+        }
+      ],
+      "mainId": 22043,
+      "npcId": [
+        3182
+      ],
+      "descTextMapHash": 2630364908
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_UI",
+        "param": [
+          "3182"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_FINISH"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 2204303,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2204303,
+            0
+          ]
+        }
+      ],
+      "mainId": 22043,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_DAILY_TASK",
+          "param": [
+            "41300"
+          ]
+        }
+      ],
+      "npcId": [
+        3182
+      ],
+      "descTextMapHash": 1050333724,
+      "finishParent": true
+    }
+  ]
+}

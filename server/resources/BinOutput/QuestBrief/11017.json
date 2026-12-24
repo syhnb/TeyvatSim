@@ -1,0 +1,51 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "chapterId": 1205,
+  "series": 1205,
+  "titleTextMapHash": 2045996751,
+  "descTextMapHash": 3551414910,
+  "id": 11017,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "1101701"
+          ]
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 1101701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1101502,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            1101702,
+            0
+          ]
+        }
+      ],
+      "mainId": 11017,
+      "descTextMapHash": 41754460,
+      "finishParent": true
+    }
+  ]
+}

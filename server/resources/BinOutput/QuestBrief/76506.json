@@ -1,0 +1,109 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 329910991,
+  "descTextMapHash": 2534775334,
+  "id": 76506,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7650601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7650601,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7650605,
+            0
+          ]
+        }
+      ],
+      "mainId": 76506,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_BATCH_SET_QUEST_VAR",
+          "param": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 1073941468
+    },
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7650601"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        }
+      ],
+      "subId": 7650602,
+      "finishCond": [
+        {
+          "param_str": "wq76506Fin",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "wq76506Fail",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "param_str": "[3_12794:1533.699,247.173,9428.093,0.000,25.091,0.000]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            27
+          ]
+        }
+      ],
+      "mainId": 76506,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7650601"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        }
+      ],
+      "descTextMapHash": 1314287436
+    }
+  ]
+}

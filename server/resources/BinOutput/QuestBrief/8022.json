@@ -1,0 +1,131 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "LCBNMMFPDFH": true,
+  "HGFFNBIGPJK": true,
+  "chapterId": 1406,
+  "series": 1406,
+  "titleTextMapHash": 571238239,
+  "descTextMapHash": 3669481262,
+  "id": 8022,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_SET_IS_GAME_TIME_LOCKED_V2",
+          "param": [
+            "0"
+          ]
+        }
+      ],
+      "subId": 802201,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            802113,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20224,
+            0
+          ]
+        }
+      ],
+      "mainId": 8022,
+      "descTextMapHash": 876880716,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 802202,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            802113,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "802202Dungeon",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 8022,
+      "descTextMapHash": 2745206524,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "802201"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_GAME_TIME",
+          "param": [
+            "17"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_IS_GAME_TIME_LOCKED_V2",
+          "param": [
+            "1"
+          ]
+        }
+      ],
+      "subId": 802203,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            802113,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "3",
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            1210,
+            1288
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            802203,
+            0
+          ]
+        }
+      ],
+      "mainId": 8022,
+      "descTextMapHash": 1708882884,
+      "finishParent": true
+    }
+  ]
+}

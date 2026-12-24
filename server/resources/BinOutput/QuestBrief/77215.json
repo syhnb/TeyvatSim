@@ -1,0 +1,122 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 3346628295,
+  "descTextMapHash": 1758467638,
+  "id": 77215,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7721501,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7721501,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7721502,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7721503,
+            0
+          ]
+        }
+      ],
+      "mainId": 77215,
+      "npcId": [
+        7842
+      ],
+      "descTextMapHash": 3331574452
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7721502,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL",
+          "param": [
+            77107,
+            1
+          ]
+        }
+      ],
+      "mainId": 77215,
+      "npcId": [
+        7884
+      ],
+      "descTextMapHash": 2844139252
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7721503,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            99902,
+            3
+          ]
+        }
+      ],
+      "mainId": 77215,
+      "descTextMapHash": 305604180
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7721504,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7721504,
+            0
+          ]
+        }
+      ],
+      "mainId": 77215,
+      "descTextMapHash": 3551282836
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7721505,
+      "finishCond": [
+        {
+          "param_str": "7721502",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77215,
+      "npcId": [
+        7842
+      ],
+      "descTextMapHash": 592404068
+    }
+  ]
+}

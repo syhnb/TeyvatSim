@@ -1,0 +1,100 @@
+{
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_ACTIVITY",
+  "suggestTrackMainQuestList": [
+    71508
+  ],
+  "titleTextMapHash": 3528152847,
+  "descTextMapHash": 1933101918,
+  "id": 71503,
+  "subQuests": [
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 6,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "30181"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7150301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7150301,
+            0
+          ]
+        }
+      ],
+      "mainId": 71503,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "166001689",
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        30181,
+        30183,
+        30184
+      ],
+      "descTextMapHash": 259559188,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 6,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q7150302_guide",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7150302,
+      "finishCond": [
+        {
+          "param_str": "Q71503",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 71503,
+      "descTextMapHash": 1674179236
+    },
+    {
+      "isRewind": true,
+      "order": 1,
+      "subId": 7150303,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            1,
+            0
+          ]
+        }
+      ],
+      "mainId": 71503,
+      "descTextMapHash": 4172768164
+    }
+  ]
+}

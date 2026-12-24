@@ -1,0 +1,83 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    210012
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 4124643831,
+  "id": 73135,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7313501,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 73135
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7313502,
+      "finishCond": [
+        {
+          "param_str": "201",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133302561,
+            561001
+          ]
+        }
+      ],
+      "mainId": 73135,
+      "npcId": [
+        20675
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7313503,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7313501,
+            0
+          ]
+        }
+      ],
+      "mainId": 73135,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_GLOBAL_VAR",
+          "param": [
+            "73100",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133302561,3"
+          ]
+        }
+      ],
+      "npcId": [
+        20675
+      ],
+      "finishParent": true
+    }
+  ]
+}

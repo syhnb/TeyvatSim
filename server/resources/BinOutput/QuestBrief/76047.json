@@ -1,0 +1,119 @@
+{
+  "rewardIdList": [
+    176047
+  ],
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "titleTextMapHash": 4285338167,
+  "descTextMapHash": 1454660118,
+  "id": 76047,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "7042"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7604701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7604701,
+            0
+          ]
+        }
+      ],
+      "mainId": 76047,
+      "npcId": [
+        7042
+      ],
+      "exclusivePlaceList": [
+        36070638
+      ],
+      "descTextMapHash": 20299588
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "7008"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7604702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7604702,
+            0
+          ]
+        }
+      ],
+      "mainId": 76047,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7604701",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        7008
+      ],
+      "exclusivePlaceList": [
+        36070638
+      ],
+      "descTextMapHash": 1907132404,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7604601",
+            "1"
+          ]
+        }
+      ],
+      "subId": 7604703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7604799,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            7604703,
+            0
+          ]
+        }
+      ],
+      "mainId": 76047,
+      "MENBBDAIAOE": true,
+      "descTextMapHash": 1287035892
+    }
+  ]
+}

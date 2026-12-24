@@ -1,0 +1,100 @@
+{
+  "rewardIdList": [
+    100382
+  ],
+  "chapterId": 1002,
+  "series": 1002,
+  "suggestTrackMainQuestList": [
+    380,
+    381,
+    383
+  ],
+  "titleTextMapHash": 2040928209,
+  "descTextMapHash": 3392246311,
+  "id": 382,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q382DragonTill"
+        ]
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 38201,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_TRIGGER_FIRE",
+          "param": [
+            1065,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_TRIGGER_FIRE",
+          "param": [
+            1066,
+            0
+          ]
+        }
+      ],
+      "mainId": 382,
+      "descTextMapHash": 2955011783
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_UI",
+        "param": [
+          "Q382DragonTillChest"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 38202,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            100159,
+            0
+          ]
+        }
+      ],
+      "mainId": 382,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133001249,1"
+          ]
+        }
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 2074972783
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 38203,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            38203,
+            0
+          ]
+        }
+      ],
+      "mainId": 382,
+      "descTextMapHash": 1109766735,
+      "finishParent": true
+    }
+  ]
+}

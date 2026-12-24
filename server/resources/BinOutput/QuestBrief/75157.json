@@ -1,0 +1,179 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 3137120975,
+  "id": 75157,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7515701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7515701,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7515705,
+            0
+          ]
+        }
+      ],
+      "mainId": 75157,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7507301",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 1959218044
+    },
+    {
+      "guide": {
+        "type": "QUEST_GUIDE_LOCATION"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7515705"
+          ]
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7515702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_FEATURE_TAG_VEHICLE",
+          "param": [
+            30015,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "[3_10253:-981.754,200.219,9760.254]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            60
+          ]
+        }
+      ],
+      "mainId": 75157,
+      "descTextMapHash": 4123448172
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7515705"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133509512"
+          ]
+        }
+      ],
+      "subId": 7515703,
+      "finishCond": [
+        {
+          "param_str": "Q7515703",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_FEATURE_TAG_VEHICLE",
+          "param": [
+            30015,
+            0
+          ]
+        },
+        {
+          "param_str": "[3_10253:-981.754,200.219,9760.254]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            60
+          ]
+        }
+      ],
+      "mainId": 75157,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133509512"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133509194"
+          ]
+        }
+      ],
+      "descTextMapHash": 3180255820
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7515704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7515702,
+            0
+          ]
+        }
+      ],
+      "mainId": 75157,
+      "descTextMapHash": 1485007564,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7515705,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7515701,
+            0
+          ]
+        }
+      ],
+      "mainId": 75157,
+      "descTextMapHash": 1381998220
+    }
+  ]
+}

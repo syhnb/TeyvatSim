@@ -1,0 +1,135 @@
+{
+  "type": "LQ",
+  "HGFFNBIGPJK": true,
+  "chapterId": 102701,
+  "series": 102701,
+  "suggestTrackMainQuestList": [
+    19135,
+    19136,
+    19137
+  ],
+  "titleTextMapHash": 2885876271,
+  "descTextMapHash": 996105742,
+  "id": 19138,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 1057,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q1913201Ningguang03"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "1913803"
+          ]
+        }
+      ],
+      "subId": 1913801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT",
+          "param": [
+            102701,
+            10301
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT",
+          "param": [
+            102701,
+            10302
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT",
+          "param": [
+            102701,
+            10303
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_ANY_MANUAL_TRANSPORT",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 19138,
+      "npcId": [
+        10211,
+        2140,
+        2142,
+        2143
+      ],
+      "descTextMapHash": 3929727548,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 1913802,
+      "finishCond": [
+        {
+          "param_str": "7,8",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            1,
+            0
+          ]
+        }
+      ],
+      "mainId": 19138,
+      "npcId": [
+        10211,
+        2140,
+        2142,
+        2143
+      ],
+      "descTextMapHash": 1703131100
+    },
+    {
+      "guide": {
+        "guideScene": 1057,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q1913201Ningguang03"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 1913803,
+      "finishCond": [
+        {
+          "param_str": "201057004",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 19138,
+      "npcId": [
+        10211,
+        2140,
+        2142,
+        2143
+      ],
+      "descTextMapHash": 3199994692
+    }
+  ]
+}

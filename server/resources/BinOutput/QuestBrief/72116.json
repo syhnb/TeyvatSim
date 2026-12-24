@@ -1,0 +1,126 @@
+{
+  "rewardIdList": [
+    172116
+  ],
+  "type": "WQ",
+  "chapterId": 10036,
+  "mainQuestTag": "MAINQUEST_TAG_RANK_ZERO_WQ",
+  "titleTextMapHash": 2233104247,
+  "descTextMapHash": 1994194702,
+  "id": 72116,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7211601,
+      "finishCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            72115,
+            0
+          ]
+        }
+      ],
+      "mainId": 72116
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "3162",
+          "SELECT_NPC_NONE"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7211602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7211601,
+            0
+          ]
+        }
+      ],
+      "mainId": 72116,
+      "npcId": [
+        3162
+      ],
+      "descTextMapHash": 1755974564
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "3162",
+          "SELECT_NPC_NONE"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7211603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7211601,
+            0
+          ]
+        }
+      ],
+      "mainId": 72116,
+      "npcId": [
+        3162
+      ],
+      "descTextMapHash": 2468362148
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "3162",
+          "SELECT_NPC_NONE"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 7211604,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7211604,
+            0
+          ]
+        }
+      ],
+      "mainId": 72116,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INIT_TIME_VAR",
+          "param": [
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        3162
+      ],
+      "descTextMapHash": 1284563964,
+      "finishParent": true
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "rewardIdList": [
+    170536
+  ],
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_ACTIVITY",
+  "titleTextMapHash": 1976520607,
+  "descTextMapHash": 3433307006,
+  "id": 70536,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "10090"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7053601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7053601,
+            0
+          ]
+        }
+      ],
+      "mainId": 70536,
+      "npcId": [
+        10090,
+        30399
+      ],
+      "descTextMapHash": 2911632924
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7053602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7053601,
+            3
+          ]
+        }
+      ],
+      "mainId": 70536,
+      "npcId": [
+        10090
+      ],
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7053603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7053601,
+            3
+          ]
+        }
+      ],
+      "mainId": 70536,
+      "npcId": [
+        10090
+      ],
+      "finishParent": true
+    }
+  ]
+}

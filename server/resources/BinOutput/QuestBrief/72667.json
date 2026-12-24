@@ -1,0 +1,78 @@
+{
+  "rewardIdList": [
+    172667
+  ],
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_ACTIVITY",
+  "titleTextMapHash": 453605039,
+  "descTextMapHash": 1882171958,
+  "id": 72667,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7266701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ITEM_LESS_THAN",
+          "param": [
+            111027,
+            1
+          ]
+        }
+      ],
+      "mainId": 72667,
+      "descTextMapHash": 1658397404
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "3200"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 2,
+      "subId": 7266702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7266701,
+            0
+          ]
+        }
+      ],
+      "mainId": 72667,
+      "descTextMapHash": 2766821260
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7266703,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            111027,
+            0
+          ]
+        }
+      ],
+      "mainId": 72667,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7266701"
+          ]
+        }
+      ],
+      "descTextMapHash": 318197292
+    }
+  ]
+}

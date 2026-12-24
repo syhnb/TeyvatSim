@@ -1,0 +1,310 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 3775899297,
+  "descTextMapHash": 2550946567,
+  "id": 21002,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 2100201,
+      "finishCond": [
+        {
+          "param_str": "133103106_start",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "descTextMapHash": 3021790874
+    },
+    {
+      "isRewind": true,
+      "order": 2,
+      "subId": 2100202,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2100202,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "descTextMapHash": 2771946082
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "subId": 2100203,
+      "finishCond": [
+        {
+          "count": 5,
+          "type": "QUEST_CONTENT_ADD_QUEST_PROGRESS",
+          "param": [
+            210020301,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133103106"
+          ]
+        }
+      ],
+      "descTextMapHash": 356139634
+    },
+    {
+      "isRewind": true,
+      "order": 9,
+      "subId": 2100204,
+      "finishCond": [
+        {
+          "param_str": "133103106_activate",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133103106"
+          ]
+        }
+      ],
+      "descTextMapHash": 2500837130
+    },
+    {
+      "isRewind": true,
+      "order": 10,
+      "subId": 2100205,
+      "finishCond": [
+        {
+          "param_str": "133103106_finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133103106"
+          ]
+        }
+      ],
+      "descTextMapHash": 664520562,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q2100206_Target",
+          "40"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 2100206,
+      "finishCond": [
+        {
+          "param_str": "133103106_progress1",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "210020301",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 1600574266
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q2100207_Target",
+          "40"
+        ]
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 2100207,
+      "finishCond": [
+        {
+          "param_str": "133103106_progress2",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "210020301",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 3342521962
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q2100208_Target",
+          "40"
+        ]
+      },
+      "isRewind": true,
+      "order": 5,
+      "subId": 2100208,
+      "finishCond": [
+        {
+          "param_str": "133103106_progress3",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "210020301",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 1207671610
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q2100209_Target",
+          "40"
+        ]
+      },
+      "isRewind": true,
+      "order": 6,
+      "subId": 2100209,
+      "finishCond": [
+        {
+          "param_str": "133103106_progress4",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "210020301",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 869205730
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q2100210_Target",
+          "40"
+        ]
+      },
+      "isRewind": true,
+      "order": 7,
+      "subId": 2100210,
+      "finishCond": [
+        {
+          "param_str": "133103106_progress5",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21002,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "210020301",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 1922690794
+    }
+  ]
+}

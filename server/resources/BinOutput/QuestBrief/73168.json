@@ -1,0 +1,127 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    210006
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 539396647,
+  "id": 73168,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7316801,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 73168
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7316802,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7300309,
+            3
+          ]
+        }
+      ],
+      "mainId": 73168,
+      "npcId": [
+        20706
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7316803,
+      "finishCond": [
+        {
+          "param_str": "201",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133304265,
+            265001
+          ]
+        }
+      ],
+      "mainId": 73168,
+      "npcId": [
+        20706
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7316804,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7316801,
+            0
+          ]
+        }
+      ],
+      "mainId": 73168,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_GLOBAL_VAR",
+          "param": [
+            "73100",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133304265,3"
+          ]
+        }
+      ],
+      "npcId": [
+        20706
+      ],
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7316805,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7302515,
+            3
+          ]
+        }
+      ],
+      "mainId": 73168,
+      "npcId": [
+        20706
+      ]
+    }
+  ]
+}

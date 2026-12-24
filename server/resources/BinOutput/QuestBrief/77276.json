@@ -1,0 +1,99 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    177276
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 52104863,
+  "descTextMapHash": 4248859502,
+  "id": 77276,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7727601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7727601,
+            0
+          ]
+        }
+      ],
+      "mainId": 77276,
+      "descTextMapHash": 548924340
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133721064"
+          ]
+        }
+      ],
+      "subId": 7727602,
+      "finishCond": [
+        {
+          "param_str": "Q7727602Suc",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77276,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133721064"
+          ]
+        }
+      ],
+      "descTextMapHash": 347143700
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7727603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7727603,
+            0
+          ]
+        }
+      ],
+      "mainId": 77276,
+      "descTextMapHash": 3689408140
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7727604,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7727602,
+            0
+          ]
+        }
+      ],
+      "mainId": 77276,
+      "descTextMapHash": 1966167604,
+      "finishParent": true
+    }
+  ]
+}

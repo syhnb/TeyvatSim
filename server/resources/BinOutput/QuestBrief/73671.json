@@ -1,0 +1,46 @@
+{
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_REPUTATION",
+  "titleTextMapHash": 3349237503,
+  "descTextMapHash": 1370850214,
+  "id": 73671,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q7367101",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7367101,
+      "finishCond": [
+        {
+          "param_str": "133301212",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 73671,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133301212"
+          ]
+        }
+      ],
+      "descTextMapHash": 2185335580,
+      "finishParent": true
+    }
+  ]
+}

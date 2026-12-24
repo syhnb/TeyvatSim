@@ -1,0 +1,85 @@
+{
+  "rewardIdList": [
+    172238
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 2681741199,
+  "descTextMapHash": 3249368790,
+  "id": 72238,
+  "subQuests": [
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 5,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q7223801_guide"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7223801,
+      "finishCond": [
+        {
+          "param_str": "72238_CheckMap",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 72238,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNLOCK_AREA",
+          "param": [
+            "5",
+            "200"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "5",
+            "155005033"
+          ]
+        }
+      ],
+      "npcId": [
+        20353
+      ],
+      "descTextMapHash": 3074753196,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 5,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "T7223801_N20353"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7223802,
+      "mainId": 72238,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNLOCK_AREA",
+          "param": [
+            "5",
+            "200"
+          ]
+        }
+      ],
+      "descTextMapHash": 2997830164,
+      "finishParent": true
+    }
+  ]
+}

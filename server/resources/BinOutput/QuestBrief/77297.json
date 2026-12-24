@@ -1,0 +1,56 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    177297
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 1129091823,
+  "descTextMapHash": 1464937390,
+  "id": 77297,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7729701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7729701,
+            0
+          ]
+        }
+      ],
+      "mainId": 77297,
+      "descTextMapHash": 1883677468
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7729702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7729701,
+            0
+          ]
+        }
+      ],
+      "mainId": 77297,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133721135"
+          ]
+        }
+      ],
+      "descTextMapHash": 65659468,
+      "finishParent": true
+    }
+  ]
+}

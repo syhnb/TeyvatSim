@@ -1,0 +1,93 @@
+{
+  "rewardIdList": [
+    100358
+  ],
+  "chapterId": 1001,
+  "series": 1001,
+  "suggestTrackMainQuestList": [
+    306,
+    307,
+    308
+  ],
+  "titleTextMapHash": 4251075033,
+  "descTextMapHash": 3824461879,
+  "id": 358,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 35800,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 358,
+      "descTextMapHash": 2056537383
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "QuestKnighthood"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 35801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_ROOM",
+          "param": [
+            1004,
+            0
+          ]
+        }
+      ],
+      "mainId": 358,
+      "descTextMapHash": 2846281071
+    },
+    {
+      "guide": {
+        "guideScene": 1004,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1006"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 3,
+      "stepDescTextMapHash": 1679041023,
+      "subId": 35802,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            35801,
+            0
+          ]
+        }
+      ],
+      "mainId": 358,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "1004",
+            "201004902,2"
+          ]
+        }
+      ],
+      "descTextMapHash": 1519184903,
+      "finishParent": true
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "rewardIdList": [
+    176218
+  ],
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 735462255,
+  "descTextMapHash": 2369191662,
+  "id": 76218,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7621801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7621801,
+            0
+          ]
+        }
+      ],
+      "mainId": 76218,
+      "descTextMapHash": 4197438044
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17948:2859.878,455.516,4190.142]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 4,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7621804"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133403818",
+            "0"
+          ]
+        }
+      ],
+      "subId": 7621802,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7621801,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "[3_17948:2859.878,455.516,4190.142]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            100
+          ]
+        }
+      ],
+      "mainId": 76218,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133403818",
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        1319
+      ],
+      "isMpBlock": true,
+      "exclusivePlaceList": [
+        34030872
+      ],
+      "descTextMapHash": 227880524,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "order": 2,
+      "guideHint": {
+        "type": "QUEST_GUIDE_HINT_QUEST_ACTIVITY_MARIONETTE_TEA_TIME_INVITE"
+      },
+      "subId": 7621803,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7621803,
+            0
+          ]
+        }
+      ],
+      "mainId": 76218,
+      "descTextMapHash": 3639378884
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17948:2859.878,455.516,4190.142]",
+          "30"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7621804,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7621804,
+            0
+          ]
+        }
+      ],
+      "mainId": 76218,
+      "npcId": [
+        1319
+      ],
+      "exclusivePlaceList": [
+        34030872
+      ],
+      "descTextMapHash": 1381198724
+    }
+  ]
+}

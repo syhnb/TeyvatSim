@@ -1,0 +1,146 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    210006
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 2989255391,
+  "id": 73128,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7312801,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 73128
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7312802,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7300309,
+            3
+          ]
+        }
+      ],
+      "mainId": 73128,
+      "npcId": [
+        20694
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7312803,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7312801,
+            0
+          ]
+        }
+      ],
+      "mainId": 73128,
+      "npcId": [
+        20694
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7312804,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7312803,
+            0
+          ]
+        }
+      ],
+      "mainId": 73128,
+      "npcId": [
+        20694
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7312805,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7312803,
+            0
+          ]
+        }
+      ],
+      "mainId": 73128,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_GLOBAL_VAR",
+          "param": [
+            "73100",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133303545,2"
+          ]
+        }
+      ],
+      "npcId": [
+        20694
+      ],
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7312806,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7302515,
+            3
+          ]
+        }
+      ],
+      "mainId": 73128,
+      "npcId": [
+        20694
+      ]
+    }
+  ]
+}

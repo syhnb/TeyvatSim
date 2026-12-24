@@ -1,0 +1,102 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 1280474687,
+  "descTextMapHash": 3566923446,
+  "id": 75276,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7527601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7527601,
+            0
+          ]
+        }
+      ],
+      "mainId": 75276,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133521191,2"
+          ]
+        }
+      ],
+      "descTextMapHash": 3625980828
+    },
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7527602,
+      "finishCond": [
+        {
+          "param_str": "Q7527602",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 75276,
+      "descTextMapHash": 969724604
+    },
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7527603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7527603,
+            0
+          ]
+        },
+        {
+          "param_str": "[3_12952:523.700,120.241,14741.140]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            8
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_ENTER_MY_WORLD_SCENE",
+          "param": [
+            20263,
+            0
+          ]
+        }
+      ],
+      "mainId": 75276,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_PARENT_QUEST"
+        }
+      ],
+      "descTextMapHash": 4254205604
+    }
+  ]
+}

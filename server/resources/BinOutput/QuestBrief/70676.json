@@ -1,0 +1,121 @@
+{
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "series": 5003,
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 2655041815,
+  "descTextMapHash": 4073490086,
+  "id": 70676,
+  "subQuests": [
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 1004,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[1004_239:-13.552,-5.000,-0.067]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7067601,
+      "finishCond": [
+        {
+          "param_str": "1004",
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            156,
+            2
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7067601,
+            0
+          ]
+        }
+      ],
+      "mainId": 70676,
+      "npcId": [
+        9500
+      ],
+      "exclusivePlaceList": [
+        4800001
+      ],
+      "descTextMapHash": 2714827020
+    },
+    {
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7067601"
+          ]
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7067602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7067601,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FAIL_DUNGEON",
+          "param": [
+            156,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            48000,
+            0
+          ]
+        }
+      ],
+      "mainId": 70676,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNLOCK_POINT",
+          "param": [
+            "3",
+            "1218"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_POINT",
+          "param": [
+            "1004",
+            "2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "48000",
+            "248000001"
+          ]
+        }
+      ],
+      "npcId": [
+        9500
+      ],
+      "exclusivePlaceList": [
+        4800001
+      ],
+      "descTextMapHash": 314379988,
+      "finishParent": true
+    }
+  ]
+}

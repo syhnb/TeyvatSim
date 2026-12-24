@@ -1,0 +1,135 @@
+{
+  "rewardIdList": [
+    100357
+  ],
+  "chapterId": 1001,
+  "series": 1001,
+  "suggestTrackMainQuestList": [
+    358
+  ],
+  "titleTextMapHash": 4246098289,
+  "descTextMapHash": 863921231,
+  "id": 357,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 35721,
+      "finishCond": [
+        {
+          "param_str": "3",
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            2004,
+            67
+          ]
+        }
+      ],
+      "mainId": 357,
+      "descTextMapHash": 401722439
+    },
+    {
+      "banType": "BAN_GROUP_TRANSPORT_ONLY",
+      "isRewind": true,
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "35721"
+          ]
+        }
+      ],
+      "subId": 35722,
+      "finishCond": [
+        {
+          "param_str": "220020001",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_MY_WORLD",
+          "param": [
+            3,
+            0
+          ]
+        }
+      ],
+      "mainId": 357,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_IS_GAME_TIME_LOCKED",
+          "param": [
+            "0"
+          ]
+        }
+      ],
+      "descTextMapHash": 3668563039
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 35723,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            35723,
+            0
+          ]
+        }
+      ],
+      "mainId": 357,
+      "descTextMapHash": 2746556759
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "QuestKnighthood"
+        ]
+      },
+      "isRewind": true,
+      "order": 5,
+      "subId": 35724,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_TRIGGER_FIRE",
+          "param": [
+            1039,
+            0
+          ]
+        }
+      ],
+      "mainId": 357,
+      "descTextMapHash": 3082111255,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 35725,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_MY_WORLD",
+          "param": [
+            3,
+            0
+          ]
+        }
+      ],
+      "mainId": 357,
+      "descTextMapHash": 1903335655
+    }
+  ]
+}

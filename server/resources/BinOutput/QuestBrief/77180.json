@@ -1,0 +1,103 @@
+{
+  "type": "WQ",
+  "chapterId": 10277,
+  "mainQuestTag": "MAINQUEST_TAG_RANK_ZERO_WQ",
+  "suggestTrackMainQuestList": [
+    77113
+  ],
+  "titleTextMapHash": 381941551,
+  "descTextMapHash": 1678188326,
+  "id": 77180,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7718001,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7718001,
+            0
+          ]
+        }
+      ],
+      "mainId": 77180,
+      "descTextMapHash": 1901629348
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_18561:10005.660,-505.146,3877.644]",
+          "15"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7718002,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7718001,
+            0
+          ]
+        }
+      ],
+      "mainId": 77180,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "7711311",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133722080"
+          ]
+        }
+      ],
+      "npcId": [
+        22759
+      ],
+      "descTextMapHash": 2636484252,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_17565:10003.610,-504.613,3874.895,0.000,317.682,0.000]",
+          "50"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7718003,
+      "finishCond": [
+        {
+          "param_str": "Q7718003",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77180,
+      "descTextMapHash": 575148020
+    }
+  ]
+}

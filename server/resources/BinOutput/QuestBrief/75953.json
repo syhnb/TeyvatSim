@@ -1,0 +1,110 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    175953
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 2851562087,
+  "descTextMapHash": 1725182566,
+  "id": 75953,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7595301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            6649304,
+            0
+          ]
+        }
+      ],
+      "mainId": 75953,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7595201",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 1210552220
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7595302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            6649204,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7595303,
+            3
+          ]
+        }
+      ],
+      "mainId": 75953,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7595201",
+            "2"
+          ]
+        }
+      ],
+      "descTextMapHash": 643646996,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7595303,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            6649205,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7595302,
+            3
+          ]
+        }
+      ],
+      "mainId": 75953,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7595201",
+            "2"
+          ]
+        }
+      ],
+      "descTextMapHash": 3787265588,
+      "finishParent": true
+    }
+  ]
+}

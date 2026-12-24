@@ -1,0 +1,95 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 1204545159,
+  "id": 74048,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7404801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7404801,
+            0
+          ]
+        }
+      ],
+      "mainId": 74048,
+      "descTextMapHash": 4257234692
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7404802,
+      "finishCond": [
+        {
+          "param_str": "7404802",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 74048,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7404801"
+          ]
+        }
+      ],
+      "descTextMapHash": 3170145148
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7404803,
+      "finishCond": [
+        {
+          "param_str": "7404803",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 74048,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7404801"
+          ]
+        }
+      ],
+      "descTextMapHash": 880486244
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7404804,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7404804,
+            0
+          ]
+        }
+      ],
+      "mainId": 74048,
+      "descTextMapHash": 2915226348,
+      "finishParent": true
+    }
+  ]
+}

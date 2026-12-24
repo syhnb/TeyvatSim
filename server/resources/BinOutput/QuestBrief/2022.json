@@ -1,0 +1,108 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "titleTextMapHash": 3255389847,
+  "id": 2022,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 202201,
+      "finishCond": [
+        {
+          "param_str": "202201,202202,202203,202204",
+          "type": "QUEST_CONTENT_COMPLETE_ANY_TALK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_ADD_QUEST_PROGRESS",
+          "param": [
+            202201,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            202101,
+            3
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            202102,
+            3
+          ]
+        }
+      ],
+      "mainId": 2022,
+      "npcId": [
+        12091,
+        12092,
+        12093,
+        12094,
+        20457,
+        20458,
+        20459,
+        20460,
+        20469,
+        20470,
+        20471,
+        20472,
+        20473,
+        20474
+      ],
+      "descTextMapHash": 3924420340
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 202202,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            202202,
+            0
+          ]
+        }
+      ],
+      "mainId": 2022,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "202201"
+          ]
+        }
+      ],
+      "descTextMapHash": 3733013460
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 202203,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            202203,
+            0
+          ]
+        }
+      ],
+      "mainId": 2022,
+      "descTextMapHash": 1394969108,
+      "finishParent": true
+    }
+  ]
+}

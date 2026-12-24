@@ -1,0 +1,90 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    174208
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 2468377119,
+  "descTextMapHash": 1172694846,
+  "id": 74208,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7420801,
+      "finishCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            74207,
+            0
+          ]
+        }
+      ],
+      "mainId": 74208,
+      "descTextMapHash": 3422365564
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "param": [
+          "30"
+        ]
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7420802,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_MONSTER_DIE",
+          "param": [
+            26162501,
+            0
+          ]
+        }
+      ],
+      "mainId": 74208,
+      "descTextMapHash": 2806268660
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "5283"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7420803,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7420803,
+            0
+          ]
+        }
+      ],
+      "mainId": 74208,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_DEL_PACK_ITEM",
+          "param": [
+            "120760",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 2355571252,
+      "finishParent": true
+    }
+  ]
+}

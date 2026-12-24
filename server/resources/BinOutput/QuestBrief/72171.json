@@ -1,0 +1,78 @@
+{
+  "rewardIdList": [
+    172171
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 622627831,
+  "descTextMapHash": 1422576142,
+  "id": 72171,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "WQ_72171_ThunderSakuraTree",
+          "0"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7217101,
+      "finishCond": [
+        {
+          "param_str": "13322021501",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 72171,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133220215"
+          ]
+        }
+      ],
+      "descTextMapHash": 2743002812,
+      "finishParent": true
+    },
+    {
+      "order": 2,
+      "subId": 7217102,
+      "finishCond": [
+        {
+          "param_str": "13322021101",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 72171
+    },
+    {
+      "order": 3,
+      "subId": 7217103,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7217103,
+            0
+          ]
+        }
+      ],
+      "mainId": 72171
+    }
+  ]
+}

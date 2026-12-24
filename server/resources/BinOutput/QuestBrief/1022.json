@@ -1,0 +1,299 @@
+{
+  "rewardIdList": [
+    101022
+  ],
+  "HGFFNBIGPJK": true,
+  "chapterId": 1103,
+  "series": 1101,
+  "suggestTrackMainQuestList": [
+    1023
+  ],
+  "titleTextMapHash": 1529124745,
+  "descTextMapHash": 1055116175,
+  "id": 1022,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q102201guild",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 102201,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            102201,
+            0
+          ]
+        }
+      ],
+      "mainId": 1022,
+      "descTextMapHash": 544802782
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "10261"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 102202,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            102202,
+            0
+          ]
+        }
+      ],
+      "mainId": 1022,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133104246,1"
+          ]
+        }
+      ],
+      "descTextMapHash": 2030931814
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "10232"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 102203,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            102203,
+            0
+          ]
+        }
+      ],
+      "mainId": 1022,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133107109,1"
+          ]
+        }
+      ],
+      "npcId": [
+        10232
+      ],
+      "descTextMapHash": 514841278
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q102204Lily"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 102204,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            102204,
+            0
+          ]
+        }
+      ],
+      "mainId": 1022,
+      "npcId": [
+        10232
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 1745900190
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q102204Lily",
+          "20"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 5,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133104626,1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "102204"
+          ]
+        }
+      ],
+      "subId": 102205,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_CLEAR_GROUP_MONSTER",
+          "param": [
+            133104626,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "Q102204Lily",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            50
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_TEAM_DEAD",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 1022,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133104626,1"
+          ]
+        }
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 2995471006
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "subId": 102206,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            102206,
+            0
+          ]
+        }
+      ],
+      "mainId": 1022,
+      "npcId": [
+        10232,
+        1015
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 1033464774
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "10272",
+          "20"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 7,
+      "subId": 102207,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            102207,
+            0
+          ]
+        }
+      ],
+      "mainId": 1022,
+      "npcId": [
+        2100,
+        2101
+      ],
+      "exclusivePlaceList": [
+        310710
+      ],
+      "descTextMapHash": 3992385398
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "10272",
+          "20"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 8,
+      "subId": 102208,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            102208,
+            0
+          ]
+        }
+      ],
+      "mainId": 1022,
+      "npcId": [
+        2100,
+        2101
+      ],
+      "exclusivePlaceList": [
+        310710
+      ],
+      "descTextMapHash": 2276095910,
+      "finishParent": true
+    }
+  ]
+}

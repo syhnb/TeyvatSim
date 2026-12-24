@@ -1,0 +1,198 @@
+{
+  "rewardIdList": [
+    100377
+  ],
+  "chapterId": 1002,
+  "series": 1002,
+  "suggestTrackMainQuestList": [
+    20101
+  ],
+  "titleTextMapHash": 2943776345,
+  "descTextMapHash": 3458758439,
+  "id": 377,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 1009,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "QuestBarExit"
+        ]
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 37701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_MY_WORLD",
+          "param": [
+            3,
+            0
+          ]
+        }
+      ],
+      "mainId": 377,
+      "descTextMapHash": 266979951
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 37702,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 377,
+      "descTextMapHash": 2785659711
+    },
+    {
+      "isRewind": true,
+      "order": 3,
+      "subId": 37703,
+      "finishCond": [
+        {
+          "param_str": "0,6",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 377,
+      "npcId": [
+        1001,
+        1009,
+        1006
+      ],
+      "descTextMapHash": 1644063463
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_UI",
+        "param": [
+          "QuestBarUI"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "37703"
+          ]
+        }
+      ],
+      "subId": 37704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            37704,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "6,23",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 377,
+      "npcId": [
+        1001,
+        1009,
+        1006
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 2959174615
+    },
+    {
+      "guide": {
+        "guideScene": 1009,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1009"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 5,
+      "subId": 37705,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            37702,
+            0
+          ]
+        }
+      ],
+      "mainId": 377,
+      "npcId": [
+        1001,
+        1009,
+        1006
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 2810238695
+    },
+    {
+      "guide": {
+        "guideScene": 1009,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1009"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 6,
+      "subId": 37706,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            37712,
+            0
+          ]
+        }
+      ],
+      "mainId": 377,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNLOCK_POINT",
+          "param": [
+            "3",
+            "113"
+          ]
+        }
+      ],
+      "npcId": [
+        1001,
+        1009,
+        1006
+      ],
+      "descTextMapHash": 1248003967,
+      "finishParent": true
+    }
+  ]
+}

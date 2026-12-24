@@ -1,0 +1,112 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 1578723071,
+  "descTextMapHash": 4203751134,
+  "id": 76173,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7617301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7617301,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE",
+          "param": [
+            20347,
+            0
+          ]
+        },
+        {
+          "param_str": "20347",
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            1014,
+            1977
+          ]
+        }
+      ],
+      "mainId": 76173,
+      "descTextMapHash": 35824540
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7617302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE",
+          "param": [
+            20347,
+            0
+          ]
+        },
+        {
+          "param_str": "20347",
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            1014,
+            1977
+          ]
+        }
+      ],
+      "mainId": 76173,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_LOCK_MIRROR_AVATAR_TEAM",
+          "param": [
+            "189",
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "descTextMapHash": 1206262740
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7617301"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        }
+      ],
+      "subId": 7617303,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            99902,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20347,
+            0
+          ]
+        }
+      ],
+      "mainId": 76173,
+      "descTextMapHash": 1609215740
+    }
+  ]
+}

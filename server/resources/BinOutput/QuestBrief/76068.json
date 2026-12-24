@@ -1,0 +1,105 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 2937449183,
+  "descTextMapHash": 1856085758,
+  "id": 76068,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7606801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7606801,
+            0
+          ]
+        }
+      ],
+      "mainId": 76068,
+      "descTextMapHash": 2944072636
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7606804"
+          ]
+        }
+      ],
+      "subId": 7606802,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7606801,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7606802,
+            0
+          ]
+        }
+      ],
+      "mainId": 76068,
+      "descTextMapHash": 3058343580
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7606803,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7606803,
+            0
+          ]
+        }
+      ],
+      "mainId": 76068,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "102",
+            "610209010,610209006"
+          ]
+        }
+      ],
+      "descTextMapHash": 1898841884,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7606804,
+      "finishCond": [
+        {
+          "param_str": "7606804",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 76068,
+      "descTextMapHash": 3478049764
+    }
+  ]
+}

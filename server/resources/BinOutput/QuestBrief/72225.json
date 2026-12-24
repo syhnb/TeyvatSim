@@ -1,0 +1,202 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 1669744303,
+  "id": 72225,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7222501,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7222501,
+            0
+          ]
+        }
+      ],
+      "mainId": 72225,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133223495"
+          ]
+        }
+      ],
+      "npcId": [
+        20320,
+        20449
+      ],
+      "descTextMapHash": 3557978932
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7222502,
+      "finishCond": [
+        {
+          "param_str": "7222502_finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 72225,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_GLOBAL_VAR",
+          "param": [
+            "72167",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "3110",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "3314",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "3414",
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        20320,
+        20449
+      ],
+      "descTextMapHash": 2022007588
+    },
+    {
+      "banType": "BAN_GROUP_TRANSPORT_MAP",
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7222503,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7222503,
+            0
+          ]
+        }
+      ],
+      "mainId": 72225,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133223123"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "3",
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        20320,
+        20449
+      ],
+      "descTextMapHash": 1417949884
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "subId": 7222504,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7222503,
+            3
+          ]
+        }
+      ],
+      "mainId": 72225,
+      "descTextMapHash": 3315423756
+    },
+    {
+      "banType": "BAN_GROUP_TRANSPORT_MAP",
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 7,
+      "subId": 7222505,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7222503,
+            0
+          ]
+        }
+      ],
+      "mainId": 72225,
+      "npcId": [
+        20320,
+        20449
+      ],
+      "descTextMapHash": 571693876,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7222506,
+      "finishCond": [
+        {
+          "param_str": "7222506_finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 72225,
+      "descTextMapHash": 3769101260
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7222507,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7222507,
+            0
+          ]
+        }
+      ],
+      "mainId": 72225
+    }
+  ]
+}

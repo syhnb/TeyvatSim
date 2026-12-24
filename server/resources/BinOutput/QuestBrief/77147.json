@@ -1,0 +1,114 @@
+{
+  "type": "WQ",
+  "titleTextMapHash": 3052617543,
+  "descTextMapHash": 2379034422,
+  "id": 77147,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7714701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7714701,
+            0
+          ]
+        }
+      ],
+      "mainId": 77147,
+      "npcId": [
+        7702
+      ],
+      "descTextMapHash": 4108746316
+    },
+    {
+      "guide": {
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "7702"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7714702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7714701,
+            0
+          ]
+        }
+      ],
+      "mainId": 77147,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133709081"
+          ]
+        }
+      ],
+      "npcId": [
+        7702
+      ],
+      "descTextMapHash": 1174969044
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_16421:8195.956,359.500,6773.412]",
+          "50"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7714703,
+      "finishCond": [
+        {
+          "param_str": "7714703",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77147,
+      "descTextMapHash": 1043131908
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "7702"
+        ]
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 7714704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7714702,
+            0
+          ]
+        }
+      ],
+      "mainId": 77147,
+      "npcId": [
+        7702
+      ],
+      "descTextMapHash": 3713779428
+    }
+  ]
+}

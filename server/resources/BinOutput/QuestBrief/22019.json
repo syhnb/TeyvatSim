@@ -1,0 +1,222 @@
+{
+  "type": "IQ",
+  "titleTextMapHash": 693366279,
+  "taskId": 41090,
+  "descTextMapHash": 1040292638,
+  "id": 22019,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "3041",
+          "SELECT_NPC_NONE"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 2201901,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2201901,
+            0
+          ]
+        }
+      ],
+      "mainId": 22019,
+      "npcId": [
+        3042,
+        3046,
+        3047,
+        3041
+      ],
+      "descTextMapHash": 4134004652
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q22019TalkA"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 2201902,
+      "finishCond": [
+        {
+          "param_str": "2201902",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 22019,
+      "npcId": [
+        3042,
+        10339,
+        10340,
+        3046,
+        3047,
+        3041,
+        12108
+      ],
+      "descTextMapHash": 131937244
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "3042",
+          "SELECT_NPC_NONE"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 3,
+      "subId": 2201903,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2201902,
+            0
+          ]
+        }
+      ],
+      "mainId": 22019,
+      "npcId": [
+        3042,
+        3046,
+        3047,
+        3041
+      ],
+      "descTextMapHash": 1082587020
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q22019daobaotuanA",
+          "20"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 2201904,
+      "finishCond": [
+        {
+          "param_str": "2201904",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 22019,
+      "npcId": [
+        3042,
+        3046,
+        3047,
+        3041
+      ],
+      "descTextMapHash": 177456004
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "3042",
+          "SELECT_NPC_NONE"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 5,
+      "subId": 2201905,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2201903,
+            0
+          ]
+        }
+      ],
+      "mainId": 22019,
+      "npcId": [
+        3042,
+        3046,
+        3047,
+        3041
+      ],
+      "descTextMapHash": 1912255180
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "3041",
+          "SELECT_NPC_NONE"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 6,
+      "subId": 2201906,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2201904,
+            0
+          ]
+        }
+      ],
+      "mainId": 22019,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133220151",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133220152",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_DAILY_TASK",
+          "param": [
+            "41090"
+          ]
+        }
+      ],
+      "npcId": [
+        3042,
+        3046,
+        3047,
+        3041
+      ],
+      "descTextMapHash": 2112978708,
+      "finishParent": true
+    }
+  ]
+}

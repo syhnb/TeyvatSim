@@ -1,0 +1,127 @@
+{
+  "rewardIdList": [
+    173191
+  ],
+  "type": "WQ",
+  "chapterId": 10107,
+  "titleTextMapHash": 101713463,
+  "descTextMapHash": 376989246,
+  "id": 73191,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q7319101_guide",
+          "55"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 3,
+      "stepDescTextMapHash": 2635241333,
+      "subId": 7319101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7319103,
+            3
+          ]
+        }
+      ],
+      "mainId": 73191,
+      "descTextMapHash": 3786324868
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "73110target"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "stepDescTextMapHash": 132692645,
+      "subId": 7319102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7311008,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7311005,
+            3
+          ]
+        }
+      ],
+      "mainId": 73191,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_DEL_PACK_ITEM",
+          "param": [
+            "101990",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 2546746212,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7319103,
+      "finishCond": [
+        {
+          "param_str": "WQ7319103",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 73191,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_GLOBAL_VAR",
+          "param": [
+            "73110",
+            "2"
+          ]
+        }
+      ],
+      "descTextMapHash": 3186208652
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7319104,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7319103,
+            3
+          ]
+        }
+      ],
+      "mainId": 73191,
+      "descTextMapHash": 1996471884
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 887933567,
+  "descTextMapHash": 1950704486,
+  "id": 76017,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7601701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7601630,
+            0
+          ]
+        }
+      ],
+      "mainId": 76017,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INIT_TIME_VAR",
+          "param": [
+            "2"
+          ]
+        }
+      ],
+      "npcId": [
+        21933
+      ],
+      "descTextMapHash": 825050764
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7601702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL",
+          "param": [
+            76016,
+            1
+          ]
+        }
+      ],
+      "mainId": 76017,
+      "descTextMapHash": 846335636
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7601703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7601703,
+            0
+          ]
+        }
+      ],
+      "mainId": 76017,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INIT_TIME_VAR",
+          "param": [
+            "0"
+          ]
+        }
+      ],
+      "descTextMapHash": 337097332
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7601703"
+          ]
+        }
+      ],
+      "subId": 7601704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7601704,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            76017,
+            0
+          ]
+        }
+      ],
+      "mainId": 76017,
+      "npcId": [
+        21836,
+        21934
+      ],
+      "descTextMapHash": 3191235292
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 7,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7601703"
+          ]
+        }
+      ],
+      "subId": 7601705,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7601705,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            76017,
+            0
+          ]
+        }
+      ],
+      "mainId": 76017,
+      "npcId": [
+        21836,
+        21934
+      ],
+      "descTextMapHash": 436111220
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7601706,
+      "finishCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            76017,
+            2
+          ]
+        }
+      ],
+      "mainId": 76017,
+      "npcId": [
+        21933
+      ],
+      "descTextMapHash": 2307965540
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7601703"
+          ]
+        }
+      ],
+      "subId": 7601707,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7601707,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            76017,
+            0
+          ]
+        }
+      ],
+      "mainId": 76017,
+      "npcId": [
+        21836,
+        21934
+      ],
+      "descTextMapHash": 2450063012
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7601708,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            1,
+            0
+          ]
+        }
+      ],
+      "mainId": 76017,
+      "descTextMapHash": 3314983804
+    }
+  ]
+}

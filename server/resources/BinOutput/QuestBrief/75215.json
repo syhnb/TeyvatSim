@@ -1,0 +1,77 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    175952
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 1895047111,
+  "descTextMapHash": 2664679382,
+  "id": 75215,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_11011:-2214.771,159.858,9303.904,0.000,323.769,0.000]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7521501,
+      "finishCond": [
+        {
+          "param_str": "7521501finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 75215,
+      "descTextMapHash": 3007865772
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "6375"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7521502,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7521502,
+            0
+          ]
+        }
+      ],
+      "mainId": 75215,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7521501",
+            "3"
+          ]
+        }
+      ],
+      "descTextMapHash": 3812895492,
+      "finishParent": true
+    }
+  ]
+}

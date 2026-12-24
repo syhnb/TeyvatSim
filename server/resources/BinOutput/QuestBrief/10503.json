@@ -1,0 +1,54 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "LQ",
+  "series": 2010,
+  "titleTextMapHash": 3520425231,
+  "descTextMapHash": 1535870046,
+  "id": 10503,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "10099"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 1050301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            1050301,
+            0
+          ]
+        },
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            1,
+            0
+          ]
+        }
+      ],
+      "mainId": 10503,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133004288,4"
+          ]
+        }
+      ],
+      "descTextMapHash": 2057629916,
+      "finishParent": true
+    }
+  ]
+}

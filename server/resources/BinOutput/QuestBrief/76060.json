@@ -1,0 +1,122 @@
+{
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_FLOWERLAND",
+  "titleTextMapHash": 1983402583,
+  "descTextMapHash": 1634287486,
+  "id": 76060,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1318"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7606001,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7606001,
+            0
+          ]
+        }
+      ],
+      "mainId": 76060,
+      "npcId": [
+        1318,
+        15702
+      ],
+      "FABHGLLGFHN": "QUEST_SHOW_ON_FOCUS_REQ",
+      "exclusivePlaceList": [
+        36030683
+      ],
+      "descTextMapHash": 3726287684
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "15702"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7606002,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7606001,
+            0
+          ]
+        }
+      ],
+      "mainId": 76060,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_DEACTIVE_ITEM_GIVING",
+          "param": [
+            "7606001"
+          ]
+        }
+      ],
+      "npcId": [
+        1318,
+        15702
+      ],
+      "exclusivePlaceList": [
+        36030683
+      ],
+      "descTextMapHash": 2467101628
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "1318"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 3,
+      "stepDescTextMapHash": 2526487509,
+      "subId": 7606003,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7606003,
+            0
+          ]
+        }
+      ],
+      "mainId": 76060,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ACTIVE_DAMSELETTE_FREE_MOON_PHASE"
+        }
+      ],
+      "npcId": [
+        1318,
+        15702
+      ],
+      "exclusivePlaceList": [
+        36030683
+      ],
+      "descTextMapHash": 1379913532,
+      "finishParent": true
+    }
+  ]
+}

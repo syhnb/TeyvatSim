@@ -1,0 +1,208 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 4036501375,
+  "id": 79037,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7903701,
+      "finishCond": [
+        {
+          "param_str": "divein",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79037,
+      "descTextMapHash": 3972335436
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7903702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            1140,
+            31
+          ]
+        }
+      ],
+      "mainId": 79037,
+      "descTextMapHash": 1511625460
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7903701"
+          ]
+        }
+      ],
+      "subId": 7903703,
+      "finishCond": [
+        {
+          "param_str": "dreamback1",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20136,
+            0
+          ]
+        }
+      ],
+      "mainId": 79037,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "9",
+            "199003175,1"
+          ]
+        }
+      ],
+      "descTextMapHash": 2039994092
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7903704,
+      "finishCond": [
+        {
+          "param_str": "divein",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 79037,
+      "descTextMapHash": 951916244
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "subId": 7903705,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            1140,
+            31
+          ]
+        }
+      ],
+      "mainId": 79037,
+      "descTextMapHash": 3562789652
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 7,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7903704"
+          ]
+        }
+      ],
+      "subId": 7903706,
+      "finishCond": [
+        {
+          "param_str": "dreamback1",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20136,
+            0
+          ]
+        }
+      ],
+      "mainId": 79037,
+      "descTextMapHash": 3184312972
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7903707,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            1139,
+            29
+          ]
+        }
+      ],
+      "mainId": 79037,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "20134",
+            "220134089,1"
+          ]
+        }
+      ],
+      "descTextMapHash": 3445868412
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "subId": 7903708,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            1139,
+            29
+          ]
+        }
+      ],
+      "mainId": 79037,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7903704"
+          ]
+        }
+      ],
+      "descTextMapHash": 1067115092
+    }
+  ]
+}

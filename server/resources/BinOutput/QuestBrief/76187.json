@@ -1,0 +1,188 @@
+{
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "titleTextMapHash": 21808095,
+  "descTextMapHash": 1580704526,
+  "id": 76187,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17356:1636.621,304.753,9539.778]",
+          "35"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7618701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7618701,
+            0
+          ]
+        }
+      ],
+      "mainId": 76187,
+      "npcId": [
+        16923,
+        16924
+      ],
+      "exclusivePlaceList": [
+        36070686
+      ],
+      "descTextMapHash": 2626458620
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "AEJMPEBJIHE": 7618702,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17356:1636.621,304.753,9539.778]",
+          "35"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7618701"
+          ]
+        }
+      ],
+      "subId": 7618702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7618702,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "[3_17356:1636.621,304.753,9539.778]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            30
+          ]
+        }
+      ],
+      "mainId": 76187,
+      "npcId": [
+        16923,
+        16924
+      ],
+      "exclusivePlaceList": [
+        36070686
+      ],
+      "descTextMapHash": 1787613180
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17356:1636.621,304.753,9539.778]",
+          "35"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7618701"
+          ]
+        }
+      ],
+      "subId": 7618703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7618703,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "[3_17356:1636.621,304.753,9539.778]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            30
+          ]
+        }
+      ],
+      "mainId": 76187,
+      "npcId": [
+        16923,
+        16924
+      ],
+      "isMpBlock": true,
+      "exclusivePlaceList": [
+        36070686
+      ],
+      "descTextMapHash": 2399157172
+    },
+    {
+      "guide": {
+        "AEJMPEBJIHE": 7618701
+      },
+      "isRewind": true,
+      "order": 4,
+      "guideTipsTextMapHash": 3489254150,
+      "subId": 7618704,
+      "finishCond": [
+        {
+          "param_str": "[3_17356:1636.621,304.753,9539.778]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            40
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7618704,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_VAR_EQUAL",
+          "param": [
+            1,
+            1
+          ]
+        }
+      ],
+      "mainId": 76187,
+      "npcId": [
+        16923,
+        16924
+      ],
+      "exclusivePlaceList": [
+        36070686
+      ],
+      "descTextMapHash": 238833388,
+      "finishParent": true
+    }
+  ]
+}

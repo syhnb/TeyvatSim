@@ -1,0 +1,112 @@
+{
+  "rewardIdList": [
+    174506
+  ],
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 2619910239,
+  "descTextMapHash": 586129862,
+  "id": 74506,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7450601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7450601,
+            0
+          ]
+        }
+      ],
+      "mainId": 74506,
+      "descTextMapHash": 3250451900
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "30423"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7450602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7450602,
+            0
+          ]
+        }
+      ],
+      "mainId": 74506,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133401172"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7450601",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        30423,
+        5075
+      ],
+      "exclusivePlaceList": [
+        340135,
+        340111
+      ],
+      "descTextMapHash": 1182537740,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_340100327:3559.953,445.895,4442.229,0.000,251.840,0.000]",
+          "15"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7450603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7450603,
+            0
+          ]
+        }
+      ],
+      "mainId": 74506,
+      "npcId": [
+        30423,
+        5075
+      ],
+      "exclusivePlaceList": [
+        340135,
+        340111
+      ],
+      "descTextMapHash": 3121529276
+    }
+  ]
+}

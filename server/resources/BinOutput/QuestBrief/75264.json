@@ -1,0 +1,98 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 2760695575,
+  "descTextMapHash": 2165828358,
+  "id": 75264,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7526401,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7526401,
+            0
+          ]
+        }
+      ],
+      "mainId": 75264,
+      "descTextMapHash": 710997716
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7526403,
+      "finishCond": [
+        {
+          "param_str": "Q7526403",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 75264,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133520150"
+          ]
+        }
+      ],
+      "npcId": [
+        22008,
+        22119
+      ],
+      "descTextMapHash": 108454724
+    },
+    {
+      "guide": {
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "22008"
+        ]
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7526404,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7526404,
+            0
+          ]
+        }
+      ],
+      "mainId": 75264,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133520185,133520150"
+          ]
+        }
+      ],
+      "npcId": [
+        22008,
+        22119
+      ],
+      "descTextMapHash": 1906646572,
+      "finishParent": true
+    }
+  ]
+}

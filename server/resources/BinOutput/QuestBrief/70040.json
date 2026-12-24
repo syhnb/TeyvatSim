@@ -1,0 +1,34 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "id": 70040,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "order": 1,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 7004001,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 70040,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "1004",
+            "201004008,1"
+          ]
+        }
+      ],
+      "finishParent": true
+    }
+  ]
+}

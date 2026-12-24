@@ -1,0 +1,46 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "LQ",
+  "chapterId": 2041,
+  "series": 2041,
+  "id": 14014,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "1401401"
+          ]
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 1401401,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1400808,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "22020000201",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 14014,
+      "finishParent": true
+    }
+  ]
+}

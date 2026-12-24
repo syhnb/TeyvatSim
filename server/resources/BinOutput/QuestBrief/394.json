@@ -1,0 +1,202 @@
+{
+  "rewardIdList": [
+    100394
+  ],
+  "chapterId": 1003,
+  "series": 1003,
+  "suggestTrackMainQuestList": [
+    398
+  ],
+  "titleTextMapHash": 1906853713,
+  "descTextMapHash": 3794442991,
+  "id": 394,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q394Target1"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 39401,
+      "finishCond": [
+        {
+          "param_str": "3",
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            2001,
+            38
+          ]
+        }
+      ],
+      "mainId": 394,
+      "npcId": [
+        1001,
+        1009,
+        1006
+      ],
+      "descTextMapHash": 681904983
+    },
+    {
+      "isRewind": true,
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "39401"
+          ]
+        }
+      ],
+      "subId": 39402,
+      "finishCond": [
+        {
+          "param_str": "DragonDie",
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FAIL_DUNGEON",
+          "param": [
+            2002,
+            0
+          ]
+        }
+      ],
+      "mainId": 394,
+      "npcId": [
+        1001,
+        1009,
+        1006
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 3536910263
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 39403,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            39403,
+            0
+          ]
+        }
+      ],
+      "mainId": 394,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REMOVE_TRIAL_AVATAR",
+          "param": [
+            "5"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "2",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133007183"
+          ]
+        }
+      ],
+      "npcId": [
+        1001,
+        1009,
+        1006
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 1511304055
+    },
+    {
+      "isRewind": true,
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "39401"
+          ]
+        }
+      ],
+      "subId": 39404,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            2002,
+            38
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FAIL_DUNGEON",
+          "param": [
+            2001,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_ENTER_MY_WORLD",
+          "param": [
+            3,
+            0
+          ]
+        }
+      ],
+      "mainId": 394,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_GRANT_TRIAL_AVATAR",
+          "param": [
+            "5"
+          ]
+        }
+      ],
+      "npcId": [
+        1001,
+        1009,
+        1006
+      ],
+      "isMpBlock": true,
+      "descTextMapHash": 26368527
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 39405,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            39405,
+            0
+          ]
+        }
+      ],
+      "mainId": 394,
+      "descTextMapHash": 2787794615,
+      "finishParent": true
+    }
+  ]
+}

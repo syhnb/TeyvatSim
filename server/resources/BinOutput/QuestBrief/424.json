@@ -1,0 +1,136 @@
+{
+  "type": "LQ",
+  "titleTextMapHash": 3021579129,
+  "id": 424,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 42401,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_ROOM",
+          "param": [
+            1013,
+            0
+          ]
+        }
+      ],
+      "mainId": 424,
+      "descTextMapHash": 3359315759
+    },
+    {
+      "isRewind": true,
+      "order": 2,
+      "subId": 42402,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            42404,
+            0
+          ]
+        }
+      ],
+      "mainId": 424
+    },
+    {
+      "order": 3,
+      "subId": 42403,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            42404,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            42403,
+            0
+          ]
+        }
+      ],
+      "mainId": 424
+    },
+    {
+      "order": 6,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "42402"
+          ]
+        }
+      ],
+      "subId": 42404,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            42404,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            42404,
+            0
+          ]
+        }
+      ],
+      "mainId": 424
+    },
+    {
+      "isRewind": true,
+      "order": 7,
+      "subId": 42405,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            42406,
+            0
+          ]
+        }
+      ],
+      "mainId": 424,
+      "finishParent": true
+    },
+    {
+      "order": 4,
+      "subId": 42406,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            42404,
+            0
+          ]
+        }
+      ],
+      "mainId": 424
+    },
+    {
+      "order": 5,
+      "subId": 42407,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            42404,
+            0
+          ]
+        }
+      ],
+      "mainId": 424
+    }
+  ]
+}

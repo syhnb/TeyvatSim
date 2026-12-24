@@ -1,0 +1,81 @@
+{
+  "LCBNMMFPDFH": true,
+  "type": "LQ",
+  "HGFFNBIGPJK": true,
+  "chapterId": 2068,
+  "series": 2068,
+  "titleTextMapHash": 985031295,
+  "descTextMapHash": 2660872806,
+  "id": 16008,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 1600801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            1600801,
+            0
+          ]
+        }
+      ],
+      "mainId": 16008,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INIT_TIME_VAR",
+          "param": [
+            "1"
+          ]
+        }
+      ],
+      "DMCMNPLMCKL": "QUEST_HIDDEN"
+    },
+    {
+      "isRewind": true,
+      "order": 2,
+      "guideHint": {
+        "type": "QUEST_GUIDE_HINT_QUEST_UNLOCK_TIME"
+      },
+      "subId": 1600802,
+      "finishCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            16008,
+            1
+          ]
+        }
+      ],
+      "mainId": 16008,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_CLEAR_TIME_VAR",
+          "param": [
+            "16008",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "201073010"
+          ]
+        }
+      ],
+      "npcId": [
+        1065,
+        1320
+      ],
+      "exclusivePlaceList": [
+        10730006
+      ],
+      "descTextMapHash": 1507556292,
+      "finishParent": true
+    }
+  ]
+}

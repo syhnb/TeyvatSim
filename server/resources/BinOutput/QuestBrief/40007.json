@@ -1,0 +1,120 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "EQ",
+  "series": 10001,
+  "titleTextMapHash": 192083921,
+  "descTextMapHash": 325319423,
+  "id": 40007,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 4000701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            4000701,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            4000701,
+            0
+          ]
+        }
+      ],
+      "mainId": 40007,
+      "npcId": [
+        10205
+      ],
+      "descTextMapHash": 3852766182
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 4000702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            4000702,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            4000702,
+            0
+          ]
+        }
+      ],
+      "mainId": 40007,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "4000701"
+          ]
+        }
+      ],
+      "npcId": [
+        10205
+      ],
+      "descTextMapHash": 2226773662
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 4000703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            4000703,
+            0
+          ]
+        }
+      ],
+      "mainId": 40007,
+      "npcId": [
+        10205
+      ],
+      "descTextMapHash": 582936286
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 4000704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            4000704,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            4000701,
+            0
+          ]
+        }
+      ],
+      "mainId": 40007,
+      "descTextMapHash": 4023697366,
+      "finishParent": true
+    }
+  ]
+}

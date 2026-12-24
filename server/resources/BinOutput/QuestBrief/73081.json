@@ -1,0 +1,307 @@
+{
+  "type": "WQ",
+  "chapterId": 10076,
+  "series": 73081,
+  "mainQuestTag": "MAINQUEST_TAG_RANK_ZERO_WQ",
+  "suggestTrackMainQuestList": [
+    73033
+  ],
+  "titleTextMapHash": 3855178815,
+  "descTextMapHash": 947045742,
+  "id": 73081,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 99,
+      "subId": 7308101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7308104,
+            3
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "descTextMapHash": 3477845220
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "stepDescTextMapHash": 170401933,
+      "subId": 7308102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7308103,
+            0
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "npcId": [
+        20656
+      ],
+      "descTextMapHash": 4128983100
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "20656"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "stepDescTextMapHash": 1638207917,
+      "subId": 7308103,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7308103,
+            0
+          ]
+        },
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "npcId": [
+        20656
+      ],
+      "descTextMapHash": 2475683844,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "order": 3,
+      "guideHint": {
+        "param1": "106",
+        "type": "QUEST_GUIDE_HINT_ARANARA_HANDBOOK_RECORD"
+      },
+      "stepDescTextMapHash": 685077725,
+      "subId": 7308104,
+      "finishCond": [
+        {
+          "count": 3,
+          "type": "QUEST_CONTENT_ADD_QUEST_PROGRESS",
+          "param": [
+            7308104,
+            0
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "subIdSet": 2,
+      "descTextMapHash": 374538276,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 7,
+      "subId": 7308105,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7306915,
+            3
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_VAR",
+          "param": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "7308104",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 3815174276
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "subId": 7308106,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7307016,
+            3
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_VAR",
+          "param": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "7308104",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 2095837628
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7308107,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7307414,
+            3
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_VAR",
+          "param": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "7308104",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 2286864548
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 98,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7308108,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_VAR_GREATER",
+          "param": [
+            1,
+            0
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "7308104",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 1046139932
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 97,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7308109,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_VAR_GREATER",
+          "param": [
+            1,
+            1
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "7308104",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 332927356
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7308110,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7308105,
+            3
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7308106,
+            3
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7308107,
+            3
+          ]
+        }
+      ],
+      "mainId": 73081,
+      "descTextMapHash": 1457484964,
+      "finishParent": true
+    }
+  ]
+}

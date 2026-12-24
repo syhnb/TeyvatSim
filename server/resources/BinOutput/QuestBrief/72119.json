@@ -1,0 +1,119 @@
+{
+  "rewardIdList": [
+    172119
+  ],
+  "type": "WQ",
+  "chapterId": 10036,
+  "mainQuestTag": "MAINQUEST_TAG_RANK_ZERO_WQ",
+  "titleTextMapHash": 3185867439,
+  "descTextMapHash": 4281875414,
+  "id": 72119,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7211901,
+      "finishCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            72118,
+            0
+          ]
+        }
+      ],
+      "mainId": 72119
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "3162"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7211902,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7211901,
+            0
+          ]
+        }
+      ],
+      "mainId": 72119,
+      "npcId": [
+        3162
+      ],
+      "descTextMapHash": 2618446836
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "3162"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7211903,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7211901,
+            0
+          ]
+        }
+      ],
+      "mainId": 72119,
+      "npcId": [
+        3162
+      ],
+      "descTextMapHash": 1109917572
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "3162"
+        ]
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 7211904,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7211904,
+            0
+          ]
+        }
+      ],
+      "mainId": 72119,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INIT_TIME_VAR",
+          "param": [
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        3162
+      ],
+      "descTextMapHash": 910450372,
+      "finishParent": true
+    }
+  ]
+}

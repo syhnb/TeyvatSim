@@ -1,0 +1,146 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    173080
+  ],
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_RANK_ZERO_WQ",
+  "titleTextMapHash": 1091367943,
+  "id": 73080,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7308001,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7308001,
+            0
+          ]
+        }
+      ],
+      "mainId": 73080,
+      "npcId": [
+        20593,
+        4327
+      ]
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7308002,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7308003,
+            3
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7308004,
+            3
+          ]
+        }
+      ],
+      "mainId": 73080,
+      "npcId": [
+        20593,
+        4327
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7308003,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7308003,
+            0
+          ]
+        }
+      ],
+      "mainId": 73080,
+      "npcId": [
+        4327
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7308004,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7308004,
+            0
+          ]
+        }
+      ],
+      "mainId": 73080,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133301542,2"
+          ]
+        }
+      ],
+      "npcId": [
+        4327
+      ]
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7308005,
+      "finishCond": [
+        {
+          "param_str": "201",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133301541,
+            541003
+          ]
+        }
+      ],
+      "mainId": 73080,
+      "npcId": [
+        4327
+      ],
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "subId": 7308006,
+      "finishCond": [
+        {
+          "param_str": "201",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133301542,
+            542005
+          ]
+        }
+      ],
+      "mainId": 73080,
+      "npcId": [
+        20593
+      ],
+      "finishParent": true
+    }
+  ]
+}

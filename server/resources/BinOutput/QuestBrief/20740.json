@@ -1,0 +1,487 @@
+{
+  "rewardIdList": [
+    120740
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 3224433287,
+  "descTextMapHash": 3201203878,
+  "id": 20740,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 1,
+      "stepDescTextMapHash": 1365137317,
+      "subId": 2074001,
+      "mainId": 20740,
+      "descTextMapHash": 1550654324
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q20740Forest",
+          "25"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 2,
+      "stepDescTextMapHash": 939514645,
+      "subId": 2074002,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            100055,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "2074002",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 4166677220
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q20740Saixiliya",
+          "25"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 3,
+      "stepDescTextMapHash": 1830117149,
+      "subId": 2074003,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            100023,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "2074002",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 3820561380
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q20740fengqidi",
+          "25"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 4,
+      "stepDescTextMapHash": 43829125,
+      "subId": 2074004,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            100024,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "2074002",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 214578100
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_FINISH"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 6,
+      "failParentShow": "QUEST_HIDDEN",
+      "stepDescTextMapHash": 3214771789,
+      "subId": 2074005,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2074004,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_DEL_PACK_ITEM_BATCH",
+          "param": [
+            "100055:1,100023:1,100024:1,100012:1"
+          ]
+        }
+      ],
+      "descTextMapHash": 836217364
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "showType": "QUEST_HIDDEN",
+      "order": 11,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 2074006,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2074005,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133004342,2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133004343,2"
+          ]
+        }
+      ],
+      "descTextMapHash": 803781332
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "showType": "QUEST_HIDDEN",
+      "order": 12,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 2074007,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2074005,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133004346,2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133004347,2"
+          ]
+        }
+      ],
+      "descTextMapHash": 2208533164
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 13,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 2074008,
+      "finishCond": [
+        {
+          "count": 4,
+          "type": "QUEST_CONTENT_ADD_QUEST_PROGRESS",
+          "param": [
+            2074002,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "2074013",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 1508287036
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 7,
+      "failParentShow": "QUEST_HIDDEN",
+      "stepDescTextMapHash": 1193638677,
+      "subId": 2074009,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            100057,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "descTextMapHash": 2470903524
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_FINISH"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 8,
+      "failParentShow": "QUEST_HIDDEN",
+      "stepDescTextMapHash": 543209029,
+      "subId": 2074010,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2074005,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133004345,2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_DEL_PACK_ITEM_BATCH",
+          "param": [
+            "100057:1"
+          ]
+        }
+      ],
+      "descTextMapHash": 2873170620
+    },
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 5,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "stepDescTextMapHash": 3799739061,
+      "subId": 2074011,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            100012,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ADD_QUEST_PROGRESS",
+          "param": [
+            "2074002",
+            "1"
+          ]
+        }
+      ],
+      "subIdSet": 1,
+      "descTextMapHash": 2120276908
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_FINISH"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1425
+      ],
+      "order": 9,
+      "failParentShow": "QUEST_HIDDEN",
+      "stepDescTextMapHash": 2426175277,
+      "subId": 2074012,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            2074009,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "descTextMapHash": 976360308,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1425"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 14,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "failParentShow": "QUEST_HIDDEN",
+      "subId": 2074013,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_ADD_QUEST_PROGRESS",
+          "param": [
+            2074013,
+            0
+          ]
+        }
+      ],
+      "mainId": 20740,
+      "descTextMapHash": 864320012
+    }
+  ]
+}

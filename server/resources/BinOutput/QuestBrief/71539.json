@@ -1,0 +1,121 @@
+{
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 849149911,
+  "descTextMapHash": 273401558,
+  "id": 71539,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7153901,
+      "finishCond": [
+        {
+          "param_str": "8,18",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            1,
+            0
+          ]
+        }
+      ],
+      "mainId": 71539,
+      "descTextMapHash": 1060758348
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_310702030:-473.947,209.902,340.950,0.000,22.076,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7153902,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7153901,
+            0
+          ]
+        }
+      ],
+      "mainId": 71539,
+      "npcId": [
+        30685
+      ],
+      "exclusivePlaceList": [
+        310710
+      ],
+      "descTextMapHash": 2504773604
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_310702030:-473.947,209.902,340.950,0.000,22.076,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7153903,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_ACTIVITY_TRIGGER_UPDATE",
+          "param": [
+            2036,
+            71539
+          ]
+        }
+      ],
+      "mainId": 71539,
+      "npcId": [
+        30685
+      ],
+      "exclusivePlaceList": [
+        310710
+      ],
+      "descTextMapHash": 424344228
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_310702030:-473.947,209.902,340.950,0.000,22.076,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 7153904,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7153903,
+            0
+          ]
+        }
+      ],
+      "mainId": 71539,
+      "npcId": [
+        30685
+      ],
+      "exclusivePlaceList": [
+        310710
+      ],
+      "descTextMapHash": 2431338180,
+      "finishParent": true
+    }
+  ]
+}

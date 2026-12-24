@@ -1,0 +1,142 @@
+{
+  "rewardIdList": [
+    170813
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 4191037167,
+  "descTextMapHash": 3857690222,
+  "id": 70813,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1409"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_START"
+      },
+      "JFCJBBCEDGD": [
+        1409
+      ],
+      "order": 1,
+      "subId": 7081301,
+      "mainId": 70813,
+      "descTextMapHash": 3700558492
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q70813PreCamp",
+          "50"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1409
+      ],
+      "order": 2,
+      "subId": 7081302,
+      "finishCond": [
+        {
+          "param_str": "1330023911",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 70813,
+      "descTextMapHash": 3259844236
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q70813Camp",
+          "50"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1409
+      ],
+      "order": 3,
+      "subId": 7081303,
+      "finishCond": [
+        {
+          "param_str": "1330023921",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 70813,
+      "descTextMapHash": 3437280244
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1409"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_FINISH"
+      },
+      "isRewind": true,
+      "JFCJBBCEDGD": [
+        1409
+      ],
+      "order": 4,
+      "subId": 7081304,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7081305,
+            0
+          ]
+        }
+      ],
+      "mainId": 70813,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133002391,1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133002392,1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_DEL_ALL_SPECIFIC_PACK_ITEM",
+          "param": [
+            "100561"
+          ]
+        }
+      ],
+      "descTextMapHash": 2919345972,
+      "finishParent": true
+    }
+  ]
+}

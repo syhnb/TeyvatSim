@@ -1,0 +1,72 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "LQ",
+  "series": 13000,
+  "descTextMapHash": 1797340326,
+  "id": 13016,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 1301601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1300114,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "0",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133302029,
+            29003
+          ]
+        }
+      ],
+      "mainId": 13016,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "1301601"
+          ]
+        }
+      ],
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 1301602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1300114,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "201",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133302029,
+            29003
+          ]
+        }
+      ],
+      "mainId": 13016,
+      "finishParent": true
+    }
+  ]
+}

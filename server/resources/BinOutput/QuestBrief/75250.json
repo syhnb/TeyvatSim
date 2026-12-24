@@ -1,0 +1,133 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 16252471,
+  "descTextMapHash": 2135318262,
+  "id": 75250,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7525001,
+      "finishCond": [
+        {
+          "param_str": "Q7525001",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 75250,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133520412,1"
+          ]
+        }
+      ],
+      "npcId": [
+        22126,
+        22125,
+        22127,
+        22128,
+        22129,
+        22130,
+        6588
+      ],
+      "descTextMapHash": 499453676
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7525002,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7525001,
+            0
+          ]
+        }
+      ],
+      "mainId": 75250,
+      "npcId": [
+        6588,
+        22122,
+        22123,
+        22124
+      ],
+      "descTextMapHash": 1966422532
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_12833:641.083,244.340,13916.260]",
+          "20"
+        ]
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7525003,
+      "finishCond": [
+        {
+          "param_str": "Q7525003",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 75250,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133520412,1"
+          ]
+        }
+      ],
+      "npcId": [
+        6588,
+        22122,
+        22123,
+        22124
+      ],
+      "descTextMapHash": 1127931476
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7525004,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7525002,
+            0
+          ]
+        }
+      ],
+      "mainId": 75250,
+      "npcId": [
+        6588
+      ],
+      "descTextMapHash": 4155325388,
+      "finishParent": true
+    }
+  ]
+}

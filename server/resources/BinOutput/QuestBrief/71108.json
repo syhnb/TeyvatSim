@@ -1,0 +1,207 @@
+{
+  "rewardIdList": [
+    171108
+  ],
+  "type": "WQ",
+  "series": 71107,
+  "suggestTrackMainQuestList": [
+    71109
+  ],
+  "titleTextMapHash": 2057936447,
+  "descTextMapHash": 1697428174,
+  "id": 71108,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "poiPointId": 44010018,
+        "type": "QUEST_GUIDE_GADGET",
+        "poiRegionId": 4401,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "133115018",
+          "18001",
+          "2127.223:387.9325:2132.488"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7110801,
+      "finishCond": [
+        {
+          "param_str": "711080101",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 71108,
+      "npcId": [
+        2484,
+        2520,
+        2230
+      ],
+      "descTextMapHash": 2920723068
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "poiPointId": 44010019,
+        "type": "QUEST_GUIDE_LOCATION",
+        "poiRegionId": 4401,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_5087:2194.907,375.886,2107.683]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7110802,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7110802,
+            0
+          ]
+        }
+      ],
+      "mainId": 71108,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133115019"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133115020"
+          ]
+        }
+      ],
+      "npcId": [
+        2484,
+        2520,
+        2230
+      ],
+      "descTextMapHash": 1293172620
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "poiPointId": 44010019,
+        "type": "QUEST_GUIDE_LOCATION",
+        "poiRegionId": 4401,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_5087:2194.907,375.886,2107.683]",
+          "20"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7110803,
+      "finishCond": [
+        {
+          "param_str": "711080301",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 71108,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133114110"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133115020"
+          ]
+        }
+      ],
+      "npcId": [
+        2484,
+        2520,
+        2230
+      ],
+      "descTextMapHash": 3550589540
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_GADGET",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "133115020",
+          "20004",
+          "2191.158:377.391:2112.363"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 7110804,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7110804,
+            0
+          ]
+        },
+        {
+          "param_str": "201",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133115020,
+            20001
+          ]
+        }
+      ],
+      "mainId": 71108,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_MAP_LAYER_UNLOCK_STATE",
+          "param": [
+            "3410702",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNHIDE_SCENE_POINT",
+          "param": [
+            "3",
+            "962"
+          ]
+        }
+      ],
+      "npcId": [
+        2484,
+        2520,
+        2230
+      ],
+      "descTextMapHash": 3584274236,
+      "finishParent": true
+    }
+  ]
+}

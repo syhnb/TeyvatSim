@@ -1,0 +1,57 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "chapterId": 2002,
+  "series": 2002,
+  "titleTextMapHash": 3948500809,
+  "descTextMapHash": 1996211023,
+  "id": 491,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 49101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_ENTER_MY_WORLD",
+          "param": [
+            3,
+            0
+          ]
+        }
+      ],
+      "mainId": 491,
+      "descTextMapHash": 970054184,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 49102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_TRIGGER_FIRE",
+          "param": [
+            1171,
+            0
+          ]
+        }
+      ],
+      "mainId": 491,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "49102"
+          ]
+        }
+      ],
+      "npcId": [
+        1009,
+        1218
+      ],
+      "descTextMapHash": 2759006816
+    }
+  ]
+}

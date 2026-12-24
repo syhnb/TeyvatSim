@@ -1,0 +1,132 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 2852027039,
+  "descTextMapHash": 693414606,
+  "id": 70111,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7011101,
+      "finishCond": [
+        {
+          "param_str": "Q7011101",
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 70111,
+      "npcId": [
+        1826
+      ],
+      "descTextMapHash": 1861471076
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7011102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7011102,
+            0
+          ]
+        },
+        {
+          "param_str": "Q70110201",
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 70111,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "103",
+            "610301220"
+          ]
+        }
+      ],
+      "npcId": [
+        1826
+      ],
+      "descTextMapHash": 193827740
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7011103,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7011103,
+            0
+          ]
+        }
+      ],
+      "mainId": 70111,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "103",
+            "610301220"
+          ]
+        }
+      ],
+      "npcId": [
+        1826
+      ],
+      "descTextMapHash": 129162940,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7011102"
+          ]
+        }
+      ],
+      "subId": 7011104,
+      "finishCond": [
+        {
+          "param_str": "Q7011104",
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "7011104",
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 70111,
+      "descTextMapHash": 2366338668
+    }
+  ]
+}

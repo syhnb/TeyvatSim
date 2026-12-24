@@ -1,0 +1,48 @@
+{
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 3928138383,
+  "descTextMapHash": 185337478,
+  "id": 72658,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q72658_NPC_Pos",
+          "15"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7265801,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7265801,
+            0
+          ]
+        }
+      ],
+      "mainId": 72658,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "72658",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        12175
+      ],
+      "descTextMapHash": 2154267244,
+      "finishParent": true
+    }
+  ]
+}

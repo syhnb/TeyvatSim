@@ -1,0 +1,102 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 2622731007,
+  "descTextMapHash": 3574035390,
+  "id": 76041,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7604101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7604101,
+            0
+          ]
+        }
+      ],
+      "mainId": 76041,
+      "npcId": [
+        22110,
+        22111
+      ],
+      "descTextMapHash": 194517908
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7604102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7604101,
+            0
+          ]
+        }
+      ],
+      "mainId": 76041,
+      "npcId": [
+        22110,
+        22111
+      ],
+      "descTextMapHash": 1067958004
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7604103,
+      "finishCond": [
+        {
+          "param_str": "Q7604103",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 76041,
+      "descTextMapHash": 720267980
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7604104,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7604102,
+            0
+          ]
+        }
+      ],
+      "mainId": 76041,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7604103"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7600301",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 416035532
+    }
+  ]
+}

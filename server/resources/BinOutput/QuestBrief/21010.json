@@ -1,0 +1,45 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 1849410257,
+  "descTextMapHash": 872889143,
+  "id": 21010,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 2101001,
+      "finishCond": [
+        {
+          "param_str": "2101001",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 21010,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "2006",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "2009",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 2119919274,
+      "finishParent": true
+    }
+  ]
+}

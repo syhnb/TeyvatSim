@@ -1,0 +1,140 @@
+{
+  "type": "WQ",
+  "titleTextMapHash": 1355891481,
+  "descTextMapHash": 2643813111,
+  "id": 407,
+  "subQuests": [
+    {
+      "guide": {
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "1105"
+        ]
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 40701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            40702,
+            0
+          ]
+        }
+      ],
+      "mainId": 407
+    },
+    {
+      "guide": {
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "1105"
+        ]
+      },
+      "order": 2,
+      "subId": 40702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_OBTAIN_MATERIAL_WITH_SUBTYPE",
+          "param": [
+            9,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            40702,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            40702,
+            0
+          ]
+        }
+      ],
+      "mainId": 407
+    },
+    {
+      "guide": {
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "1105"
+        ]
+      },
+      "order": 3,
+      "subId": 40703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            40704,
+            0
+          ]
+        }
+      ],
+      "mainId": 407
+    },
+    {
+      "guide": {
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "1105"
+        ]
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 40704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            40705,
+            0
+          ]
+        }
+      ],
+      "mainId": 407,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "40701"
+          ]
+        }
+      ],
+      "subId": 40705,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            40705,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            40705,
+            0
+          ]
+        }
+      ],
+      "mainId": 407
+    }
+  ]
+}

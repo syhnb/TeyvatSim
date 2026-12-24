@@ -1,0 +1,159 @@
+{
+  "rewardIdList": [
+    172130
+  ],
+  "type": "WQ",
+  "chapterId": 10037,
+  "titleTextMapHash": 3334183519,
+  "descTextMapHash": 744646318,
+  "id": 72130,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "stepDescTextMapHash": 2508459565,
+      "subId": 7213004,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7213301,
+            0
+          ]
+        }
+      ],
+      "mainId": 72130,
+      "descTextMapHash": 381260316
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "20235",
+          "SELECT_NPC_NONE"
+        ]
+      },
+      "isRewind": true,
+      "order": 5,
+      "stepDescTextMapHash": 941895277,
+      "subId": 7213005,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7213002,
+            0
+          ]
+        }
+      ],
+      "mainId": 72130,
+      "descTextMapHash": 3942673172
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_UI",
+        "param": [
+          "20235"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 6,
+      "guideTipsTextMapHash": 108975718,
+      "stepDescTextMapHash": 716710789,
+      "subId": 7213006,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7213006,
+            0
+          ]
+        }
+      ],
+      "mainId": 72130,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133212034"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "3009",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "3136",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "3141",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "3181",
+            "0"
+          ]
+        }
+      ],
+      "descTextMapHash": 1352989692,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 7,
+      "subId": 7213007,
+      "mainId": 72130,
+      "descTextMapHash": 1687088804
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "subId": 7213008,
+      "mainId": 72130,
+      "descTextMapHash": 801568708
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 9,
+      "subId": 7213009,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7213009,
+            0
+          ]
+        }
+      ],
+      "mainId": 72130,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133212034"
+          ]
+        }
+      ],
+      "descTextMapHash": 1138831172
+    }
+  ]
+}

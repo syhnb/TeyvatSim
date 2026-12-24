@@ -1,0 +1,81 @@
+{
+  "type": "WQ",
+  "titleTextMapHash": 1003978527,
+  "descTextMapHash": 1796009582,
+  "id": 72013,
+  "subQuests": [
+    {
+      "guide": {
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "1036"
+        ]
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7201301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7201301,
+            0
+          ]
+        }
+      ],
+      "mainId": 72013
+    },
+    {
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7201301"
+          ]
+        }
+      ],
+      "subId": 7201302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7201302,
+            0
+          ]
+        }
+      ],
+      "mainId": 72013,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1088"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7201303,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7201303,
+            0
+          ]
+        }
+      ],
+      "mainId": 72013,
+      "npcId": [
+        1088
+      ],
+      "finishParent": true
+    }
+  ]
+}

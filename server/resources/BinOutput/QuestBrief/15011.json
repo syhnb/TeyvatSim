@@ -1,0 +1,113 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "LCBNMMFPDFH": true,
+  "type": "LQ",
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_NATLAN_TRIBAL",
+  "titleTextMapHash": 2017211935,
+  "descTextMapHash": 1869356022,
+  "id": 15011,
+  "subQuests": [
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 1501101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            1501101,
+            0
+          ]
+        }
+      ],
+      "mainId": 15011,
+      "descTextMapHash": 1112090348
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 1501102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            1501103,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1500413,
+            3
+          ]
+        }
+      ],
+      "mainId": 15011,
+      "descTextMapHash": 3846435580
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 1501103,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1501102,
+            4
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1500418,
+            3
+          ]
+        }
+      ],
+      "mainId": 15011,
+      "descTextMapHash": 1716194004,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "1501102"
+          ]
+        }
+      ],
+      "subId": 1501104,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1500413,
+            3
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            1501102,
+            3
+          ]
+        }
+      ],
+      "mainId": 15011,
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 2932672500
+    }
+  ]
+}

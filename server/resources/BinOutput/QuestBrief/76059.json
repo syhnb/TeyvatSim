@@ -1,0 +1,157 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 1847805765,
+  "descTextMapHash": 2392320862,
+  "id": 76059,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7605901,
+      "finishCond": [
+        {
+          "param_str": "1",
+          "type": "QUEST_CONTENT_TIME_VAR_PASS_DAY",
+          "param": [
+            76033,
+            3
+          ]
+        }
+      ],
+      "mainId": 76059,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_CLEAR_TIME_VAR",
+          "param": [
+            "76033",
+            "3"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7605901",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 203526020
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7605904,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7605905,
+            3
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7605906,
+            3
+          ]
+        }
+      ],
+      "mainId": 76059,
+      "descTextMapHash": 2500638500
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7605905,
+      "finishCond": [
+        {
+          "param_str": "108895",
+          "type": "QUEST_CONTENT_FINISH_ANY_FOOD_COOK",
+          "param": [
+            133601030,
+            30001
+          ]
+        }
+      ],
+      "mainId": 76059,
+      "descTextMapHash": 1902930444
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7605906,
+      "finishCond": [
+        {
+          "param_str": "108862,108863",
+          "type": "QUEST_CONTENT_FINISH_ANY_FOOD_COOK",
+          "param": [
+            133601030,
+            30001
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "108895",
+          "type": "QUEST_CONTENT_FINISH_ANY_FOOD_COOK",
+          "param": [
+            133601030,
+            30001
+          ]
+        }
+      ],
+      "mainId": 76059,
+      "descTextMapHash": 440667132
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7605904"
+          ]
+        }
+      ],
+      "subId": 7605907,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7605901,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7605902,
+            0
+          ]
+        }
+      ],
+      "mainId": 76059,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133601030"
+          ]
+        }
+      ],
+      "descTextMapHash": 647316460,
+      "finishParent": true
+    }
+  ]
+}

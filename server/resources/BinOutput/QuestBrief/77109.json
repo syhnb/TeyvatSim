@@ -1,0 +1,115 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 498262007,
+  "descTextMapHash": 1891255030,
+  "id": 77109,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7710901,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            99902,
+            3
+          ]
+        }
+      ],
+      "mainId": 77109,
+      "npcId": [
+        22324,
+        22325,
+        22326,
+        22329,
+        22332,
+        22331,
+        22333,
+        22334,
+        22875,
+        22876,
+        22864,
+        22865,
+        22866,
+        22867,
+        22868,
+        22869
+      ],
+      "descTextMapHash": 3524639724
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7710902,
+      "finishCond": [
+        {
+          "param_str": "Q7710902",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77109,
+      "descTextMapHash": 323991060
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7710903,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7710908,
+            0
+          ]
+        }
+      ],
+      "mainId": 77109,
+      "descTextMapHash": 1602812868
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7710904,
+      "finishCond": [
+        {
+          "param_str": "Q7710904",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77109,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_TPS_GLASSES_CHAT_PROGRESS",
+          "param": [
+            "16",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133726050,1"
+          ]
+        }
+      ],
+      "descTextMapHash": 4262875012
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "type": "WQ",
+  "suggestTrackMainQuestList": [
+    100469
+  ],
+  "titleTextMapHash": 3277174177,
+  "descTextMapHash": 3160488263,
+  "id": 469,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q469Paimon1"
+        ]
+      },
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 46901,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_TRIGGER_FIRE",
+          "param": [
+            1096,
+            0
+          ]
+        }
+      ],
+      "mainId": 469,
+      "descTextMapHash": 2484957359
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q469Paimon1"
+        ]
+      },
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 46902,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_CITY_LEVEL_UP",
+          "param": [
+            1,
+            2
+          ]
+        }
+      ],
+      "mainId": 469,
+      "descTextMapHash": 3357318207,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1486"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 46903,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            46901,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            46902,
+            0
+          ]
+        }
+      ],
+      "mainId": 469,
+      "descTextMapHash": 106116511,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 46904,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            107001,
+            1
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            30902,
+            0
+          ]
+        }
+      ],
+      "mainId": 469,
+      "descTextMapHash": 3402784999
+    }
+  ]
+}

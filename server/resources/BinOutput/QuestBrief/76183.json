@@ -1,0 +1,202 @@
+{
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "titleTextMapHash": 1940203231,
+  "descTextMapHash": 92834678,
+  "id": 76183,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17189:3236.828,406.701,9928.058]",
+          "40"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7618301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7618301,
+            0
+          ]
+        }
+      ],
+      "mainId": 76183,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REGISTER_DYNAMIC_GROUP",
+          "param": [
+            "3",
+            "133601407"
+          ]
+        }
+      ],
+      "npcId": [
+        1080
+      ],
+      "exclusivePlaceList": [
+        36010717
+      ],
+      "descTextMapHash": 2755939868
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "AEJMPEBJIHE": 7618302,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17189:3236.828,406.701,9928.058]",
+          "40"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7618301"
+          ]
+        }
+      ],
+      "subId": 7618302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7618302,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "[3_17189:3236.828,406.701,9928.058]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            40
+          ]
+        }
+      ],
+      "mainId": 76183,
+      "npcId": [
+        1080
+      ],
+      "exclusivePlaceList": [
+        36010717
+      ],
+      "descTextMapHash": 2068587332
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17189:3236.828,406.701,9928.058]",
+          "40"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7618301"
+          ]
+        }
+      ],
+      "subId": 7618303,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7618301,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "[3_17189:3236.828,406.701,9928.058]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            40
+          ]
+        }
+      ],
+      "mainId": 76183,
+      "npcId": [
+        1080
+      ],
+      "isMpBlock": true,
+      "exclusivePlaceList": [
+        36010717
+      ],
+      "descTextMapHash": 940993452
+    },
+    {
+      "guide": {
+        "AEJMPEBJIHE": 7618301
+      },
+      "isRewind": true,
+      "order": 4,
+      "guideTipsTextMapHash": 2173268934,
+      "subId": 7618304,
+      "finishCond": [
+        {
+          "param_str": "[3_17189:3236.828,406.701,9928.058]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            50
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7618302,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_VAR_EQUAL",
+          "param": [
+            1,
+            1
+          ]
+        }
+      ],
+      "mainId": 76183,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133601407",
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        1080
+      ],
+      "exclusivePlaceList": [
+        36010717
+      ],
+      "descTextMapHash": 1179367364,
+      "finishParent": true
+    }
+  ]
+}

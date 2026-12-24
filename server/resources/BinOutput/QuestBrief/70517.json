@@ -1,0 +1,66 @@
+{
+  "rewardIdList": [
+    170517
+  ],
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 1166749295,
+  "descTextMapHash": 3851869046,
+  "id": 70517,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 9,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q7051701_T7051701_N30202",
+          "20"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7051701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7051701,
+            0
+          ]
+        }
+      ],
+      "mainId": 70517,
+      "npcId": [
+        30221
+      ],
+      "descTextMapHash": 3629280084,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7051702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7051702,
+            0
+          ]
+        }
+      ],
+      "mainId": 70517,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REGISTER_DYNAMIC_GROUP",
+          "param": [
+            "9",
+            "199001104"
+          ]
+        }
+      ]
+    }
+  ]
+}

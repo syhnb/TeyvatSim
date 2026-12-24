@@ -1,0 +1,65 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "titleTextMapHash": 3163945871,
+  "descTextMapHash": 4610030,
+  "id": 4003,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 1085,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 400301,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            400301,
+            0
+          ]
+        }
+      ],
+      "mainId": 4003,
+      "descTextMapHash": 3616199532,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "1076"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 100,
+      "subId": 400302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            400301,
+            0
+          ]
+        }
+      ],
+      "mainId": 4003,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133403553"
+          ]
+        }
+      ],
+      "descTextMapHash": 353301268,
+      "finishParent": true
+    }
+  ]
+}

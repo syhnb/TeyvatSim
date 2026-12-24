@@ -1,0 +1,118 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 3170293535,
+  "descTextMapHash": 3913138174,
+  "id": 74220,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7422001,
+      "finishCond": [
+        {
+          "param_str": "q74220011",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 74220,
+      "npcId": [
+        6415
+      ],
+      "descTextMapHash": 1642051556,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7422002,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7422002,
+            0
+          ]
+        }
+      ],
+      "mainId": 74220,
+      "npcId": [
+        6415
+      ],
+      "descTextMapHash": 236902044
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7422002"
+          ]
+        }
+      ],
+      "subId": 7422003,
+      "finishCond": [
+        {
+          "param_str": "Q742200320",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "q7422003",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 74220,
+      "npcId": [
+        6415
+      ],
+      "descTextMapHash": 1846213196
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7422004,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_GLOBAL_VAR_EQUAL",
+          "param": [
+            7500001,
+            1
+          ]
+        }
+      ],
+      "mainId": 74220,
+      "npcId": [
+        6415
+      ],
+      "descTextMapHash": 4151736228
+    }
+  ]
+}

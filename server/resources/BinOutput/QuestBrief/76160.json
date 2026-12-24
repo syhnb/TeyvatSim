@@ -1,0 +1,113 @@
+{
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "chapterId": 10178,
+  "series": 76100,
+  "titleTextMapHash": 1176880127,
+  "descTextMapHash": 3677388574,
+  "id": 76160,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_13844:6280.764,236.861,10030.080]"
+        ]
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7616001,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7616001,
+            0
+          ]
+        }
+      ],
+      "mainId": 76160,
+      "npcId": [
+        7183
+      ],
+      "descTextMapHash": 1182681692
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_15322:6266.274,231.047,10026.410]",
+          "25"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7616002,
+      "finishCond": [
+        {
+          "param_str": "Q7616002",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 76160,
+      "npcId": [
+        7183
+      ],
+      "descTextMapHash": 2934925076
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_13844:6280.764,236.861,10030.080]"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7616003,
+      "finishCond": [
+        {
+          "param_str": "Q7616103",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 76160,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133610089",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133610022,133610037"
+          ]
+        }
+      ],
+      "npcId": [
+        7183
+      ],
+      "descTextMapHash": 2082069268,
+      "finishParent": true
+    }
+  ]
+}

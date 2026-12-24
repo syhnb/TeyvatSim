@@ -1,0 +1,71 @@
+{
+  "rewardIdList": [
+    125005
+  ],
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 1359815825,
+  "descTextMapHash": 159379879,
+  "id": 25005,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q25005Target"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 2500501,
+      "finishCond": [
+        {
+          "param_str": "3",
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            2012,
+            48
+          ]
+        }
+      ],
+      "mainId": 25005,
+      "descTextMapHash": 3402812575
+    },
+    {
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "2500501"
+          ]
+        }
+      ],
+      "subId": 2500502,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_DUNGEON",
+          "param": [
+            2012,
+            48
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FAIL_DUNGEON",
+          "param": [
+            2012,
+            0
+          ]
+        }
+      ],
+      "mainId": 25005,
+      "descTextMapHash": 462062671,
+      "finishParent": true
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "type": "LQ",
+  "HGFFNBIGPJK": true,
+  "chapterId": 105501,
+  "series": 105501,
+  "titleTextMapHash": 3611731855,
+  "descTextMapHash": 1789221526,
+  "id": 19020,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q19020_Wulang1"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 1902001,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            1902001,
+            0
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039,
+        3091
+      ],
+      "exclusivePlaceList": [
+        320905
+      ],
+      "descTextMapHash": 3080069892
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "505"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 2,
+      "subId": 1902002,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT",
+          "param": [
+            105501,
+            1902001
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039,
+        3091
+      ],
+      "exclusivePlaceList": [
+        320905
+      ],
+      "descTextMapHash": 627492388
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q19020_Wulang2"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 1902003,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            1902003,
+            0
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039
+      ],
+      "exclusivePlaceList": [
+        322003
+      ],
+      "descTextMapHash": 700742372
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "505"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 4,
+      "subId": 1902004,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT",
+          "param": [
+            105501,
+            1902002
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039
+      ],
+      "exclusivePlaceList": [
+        322003
+      ],
+      "descTextMapHash": 1572211212
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q19020_Wulang2",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 5,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_REMOVE_TRIAL_AVATAR",
+          "param": [
+            "503"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "1902003"
+          ]
+        }
+      ],
+      "subId": 1902005,
+      "finishCond": [
+        {
+          "param_str": "1902005",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_ANY_MANUAL_TRANSPORT",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_NOT_FINISH_PLOT",
+          "param": [
+            1902099,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_TEAM_DEAD",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "param_str": "Q19020_Wulang2",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            60
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REMOVE_TRIAL_AVATAR",
+          "param": [
+            "503"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133220679",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        1039
+      ],
+      "isMpBlock": true,
+      "exclusivePlaceList": [
+        322003
+      ],
+      "descTextMapHash": 160598980
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "505"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 6,
+      "subId": 1902006,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT",
+          "param": [
+            105501,
+            1902003
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039
+      ],
+      "exclusivePlaceList": [
+        322003
+      ],
+      "descTextMapHash": 3353384596
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q19020_Wulang4"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 7,
+      "subId": 1902007,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            1902007,
+            0
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039
+      ],
+      "descTextMapHash": 4096952004
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "505"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 8,
+      "subId": 1902008,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT",
+          "param": [
+            105501,
+            1902004
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039
+      ],
+      "descTextMapHash": 1782684228
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q19020_WulangWalk1"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 9,
+      "stepDescTextMapHash": 203904629,
+      "subId": 1902009,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            1902009,
+            0
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039
+      ],
+      "exclusivePlaceList": [
+        4005605
+      ],
+      "descTextMapHash": 1497978660
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "505"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "order": 10,
+      "subId": 1902010,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_MAIN_COOP_ENTER_SAVE_POINT",
+          "param": [
+            105501,
+            1902005
+          ]
+        }
+      ],
+      "mainId": 19020,
+      "npcId": [
+        1039
+      ],
+      "exclusivePlaceList": [
+        4005605
+      ],
+      "descTextMapHash": 870307756,
+      "finishParent": true
+    }
+  ]
+}

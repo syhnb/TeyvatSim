@@ -1,0 +1,119 @@
+{
+  "rewardIdList": [
+    177501
+  ],
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 257971855,
+  "descTextMapHash": 2404946486,
+  "id": 77501,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7750101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7750101,
+            0
+          ]
+        }
+      ],
+      "mainId": 77501,
+      "descTextMapHash": 2613591980
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_18032:9617.271,397.284,6688.396]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7750102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7750102,
+            0
+          ]
+        }
+      ],
+      "mainId": 77501,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7750103",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        16951,
+        17015
+      ],
+      "exclusivePlaceList": [
+        37120859
+      ],
+      "descTextMapHash": 3133548212
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_18033:9342.603,248.560,6687.808]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7750103,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7750103,
+            0
+          ]
+        }
+      ],
+      "mainId": 77501,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133712124,2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7750101",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        17027,
+        16951,
+        17015
+      ],
+      "descTextMapHash": 3347576676,
+      "finishParent": true
+    }
+  ]
+}

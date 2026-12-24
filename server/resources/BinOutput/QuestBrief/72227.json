@@ -1,0 +1,205 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 458061567,
+  "id": 72227,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7222701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7222701,
+            0
+          ]
+        }
+      ],
+      "mainId": 72227,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133223497"
+          ]
+        }
+      ],
+      "npcId": [
+        20453
+      ],
+      "descTextMapHash": 1491221308
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7222702,
+      "finishCond": [
+        {
+          "param_str": "7222702_finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 72227,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_GLOBAL_VAR",
+          "param": [
+            "72167",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_WEATHER_GADGET",
+          "param": [
+            "3112",
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        20453
+      ],
+      "descTextMapHash": 133990052
+    },
+    {
+      "banType": "BAN_GROUP_TRANSPORT_MAP",
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 6,
+      "subId": 7222703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7222703,
+            0
+          ]
+        }
+      ],
+      "mainId": 72227,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133223125"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_CHANGE_MAP_AREA_STATE",
+          "param": [
+            "6",
+            "0"
+          ]
+        }
+      ],
+      "npcId": [
+        20453
+      ],
+      "descTextMapHash": 3303266020
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 7,
+      "subId": 7222704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7222703,
+            3
+          ]
+        }
+      ],
+      "mainId": 72227,
+      "descTextMapHash": 3911440052
+    },
+    {
+      "banType": "BAN_GROUP_TRANSPORT_MAP",
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "subId": 7222705,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7222703,
+            0
+          ]
+        }
+      ],
+      "mainId": 72227,
+      "npcId": [
+        20453
+      ],
+      "descTextMapHash": 916900700,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7222706,
+      "finishCond": [
+        {
+          "param_str": "7222706_finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 72227,
+      "descTextMapHash": 3913403980
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7222707,
+      "finishCond": [
+        {
+          "param_str": "7222707_finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 72227,
+      "descTextMapHash": 3398115260
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7222708,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7222708,
+            0
+          ]
+        }
+      ],
+      "mainId": 72227,
+      "descTextMapHash": 498207580
+    }
+  ]
+}

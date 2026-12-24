@@ -1,0 +1,109 @@
+{
+  "rewardIdList": [
+    171050
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 242786991,
+  "descTextMapHash": 3157677630,
+  "id": 71050,
+  "subQuests": [
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 6,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "2618"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7105001,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7105004,
+            0
+          ]
+        }
+      ],
+      "mainId": 71050,
+      "descTextMapHash": 988584820
+    },
+    {
+      "isRewind": true,
+      "order": 3,
+      "subId": 7105002,
+      "finishCond": [
+        {
+          "count": 8,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            101212,
+            0
+          ]
+        }
+      ],
+      "mainId": 71050,
+      "descTextMapHash": 2993906484
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 6,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "2618"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 7105003,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7105007,
+            0
+          ]
+        }
+      ],
+      "mainId": 71050,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_DEL_PACK_ITEM",
+          "param": [
+            "101212",
+            "8"
+          ]
+        }
+      ],
+      "descTextMapHash": 1786559172,
+      "finishParent": true
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7105004,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            101212,
+            0
+          ]
+        }
+      ],
+      "mainId": 71050,
+      "descTextMapHash": 2290155332
+    }
+  ]
+}

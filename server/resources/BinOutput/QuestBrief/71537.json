@@ -1,0 +1,118 @@
+{
+  "type": "WQ",
+  "mainQuestTag": "MAINQUEST_TAG_GUIDE",
+  "titleTextMapHash": 816423599,
+  "descTextMapHash": 4061544142,
+  "id": 71537,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 7153701,
+      "finishCond": [
+        {
+          "param_str": "8,18",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            1,
+            0
+          ]
+        }
+      ],
+      "mainId": 71537,
+      "descTextMapHash": 540069796
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "30683"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7153702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7153701,
+            0
+          ]
+        }
+      ],
+      "mainId": 71537,
+      "npcId": [
+        1027
+      ],
+      "exclusivePlaceList": [
+        310710
+      ],
+      "descTextMapHash": 543827620
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "30683"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7153703,
+      "finishCond": [
+        {
+          "count": 1,
+          "type": "QUEST_CONTENT_ACTIVITY_TRIGGER_UPDATE",
+          "param": [
+            2036,
+            71537
+          ]
+        }
+      ],
+      "mainId": 71537,
+      "npcId": [
+        1027
+      ],
+      "exclusivePlaceList": [
+        310710
+      ],
+      "descTextMapHash": 442932972
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "30683"
+        ]
+      },
+      "isRewind": true,
+      "order": 4,
+      "subId": 7153704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7153703,
+            0
+          ]
+        }
+      ],
+      "mainId": 71537,
+      "npcId": [
+        1027
+      ],
+      "exclusivePlaceList": [
+        310710
+      ],
+      "descTextMapHash": 2782592716,
+      "finishParent": true
+    }
+  ]
+}

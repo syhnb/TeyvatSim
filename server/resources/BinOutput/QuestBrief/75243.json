@@ -1,0 +1,125 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 1194989303,
+  "descTextMapHash": 4195137086,
+  "id": 75243,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7524301,
+      "finishCond": [
+        {
+          "param_str": "Q7524301",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 75243,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133520414,2"
+          ]
+        }
+      ],
+      "npcId": [
+        6588,
+        6575,
+        6576,
+        6577,
+        6579,
+        6580,
+        6581
+      ],
+      "descTextMapHash": 4002345956
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7524302,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7524301,
+            0
+          ]
+        }
+      ],
+      "mainId": 75243,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133520411,2"
+          ]
+        }
+      ],
+      "npcId": [
+        6588,
+        6575,
+        6576,
+        6577,
+        6579,
+        6580,
+        6581
+      ],
+      "descTextMapHash": 3949595308
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7524303,
+      "finishCond": [
+        {
+          "param_str": "0,24",
+          "type": "QUEST_CONTENT_GAME_TIME_TICK",
+          "param": [
+            1,
+            0
+          ]
+        }
+      ],
+      "mainId": 75243,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133520413,2;133520295,2;133520055,2;133520048,2;133520415,2;133520416,2;133520417,2;133520418,2;133520419,2;133520414,3"
+          ]
+        }
+      ],
+      "npcId": [
+        6588,
+        6575,
+        6576,
+        6577,
+        6579,
+        6580,
+        6581
+      ],
+      "descTextMapHash": 109899604,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7524304,
+      "mainId": 75243,
+      "descTextMapHash": 2818120548
+    }
+  ]
+}

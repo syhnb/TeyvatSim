@@ -1,0 +1,194 @@
+{
+  "rewardIdList": [
+    100381
+  ],
+  "chapterId": 1002,
+  "series": 1002,
+  "suggestTrackMainQuestList": [
+    380,
+    382,
+    383
+  ],
+  "titleTextMapHash": 396979777,
+  "descTextMapHash": 3173561207,
+  "id": 381,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q381DragonTill"
+        ]
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 38101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            38101,
+            0
+          ]
+        }
+      ],
+      "mainId": 381,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_DEL_PACK_ITEM",
+          "param": [
+            "100160",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 3708220407
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "Q381DragonTill"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 38102,
+      "finishCond": [
+        {
+          "param_str": "3",
+          "type": "QUEST_CONTENT_ENTER_DUNGEON",
+          "param": [
+            10,
+            40
+          ]
+        }
+      ],
+      "mainId": 381,
+      "isMpBlock": true,
+      "descTextMapHash": 1668764335
+    },
+    {
+      "guide": {
+        "guideScene": 1006,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "DUMMY_POS 1006001"
+        ]
+      },
+      "isRewind": true,
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "38101"
+          ]
+        }
+      ],
+      "subId": 38103,
+      "finishCond": [
+        {
+          "param_str": "DragonTear",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FAIL_DUNGEON",
+          "param": [
+            10,
+            0
+          ]
+        }
+      ],
+      "mainId": 381,
+      "isMpBlock": true,
+      "descTextMapHash": 872511127
+    },
+    {
+      "guide": {
+        "guideScene": 1006,
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "DUMMY_POS 1006002"
+        ]
+      },
+      "isRewind": true,
+      "order": 4,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "38101"
+          ]
+        }
+      ],
+      "subId": 38104,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_OBTAIN_ITEM",
+          "param": [
+            100160,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FAIL_DUNGEON",
+          "param": [
+            10,
+            0
+          ]
+        }
+      ],
+      "mainId": 381,
+      "isMpBlock": true,
+      "descTextMapHash": 1579328255
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "38101"
+          ]
+        }
+      ],
+      "subId": 38105,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            38105,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FAIL_DUNGEON",
+          "param": [
+            10,
+            0
+          ]
+        }
+      ],
+      "mainId": 381,
+      "isMpBlock": true,
+      "descTextMapHash": 1671128983,
+      "finishParent": true
+    }
+  ]
+}

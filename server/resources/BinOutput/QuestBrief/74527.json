@@ -1,0 +1,77 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 968431375,
+  "descTextMapHash": 727897910,
+  "id": 74527,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7452701,
+      "finishCond": [
+        {
+          "param_str": "7452701",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 74527,
+      "descTextMapHash": 1328729748
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7452701"
+          ]
+        }
+      ],
+      "subId": 7452702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7452701,
+            4
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "7452702",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "param_str": "[1084_134:-6.686,1.752,-3.045]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            1084,
+            10
+          ]
+        }
+      ],
+      "mainId": 74527,
+      "npcId": [
+        1308
+      ],
+      "exclusivePlaceList": [
+        108401
+      ],
+      "descTextMapHash": 2376285820
+    }
+  ]
+}

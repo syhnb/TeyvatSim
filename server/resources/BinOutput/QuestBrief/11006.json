@@ -1,0 +1,69 @@
+{
+  "type": "LQ",
+  "titleTextMapHash": 237090705,
+  "descTextMapHash": 1220413271,
+  "id": 11006,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q1100601_Target",
+          "40"
+        ]
+      },
+      "isRewind": true,
+      "order": 1,
+      "subId": 1100601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_TRIGGER_FIRE",
+          "param": [
+            1168,
+            0
+          ]
+        }
+      ],
+      "mainId": 11006,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133103015"
+          ]
+        }
+      ],
+      "descTextMapHash": 1112239022
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "Q1100602_Target"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 1100602,
+      "finishCond": [
+        {
+          "param_str": "133103015_finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 11006,
+      "descTextMapHash": 3473831782,
+      "finishParent": true
+    }
+  ]
+}

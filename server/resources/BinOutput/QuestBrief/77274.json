@@ -1,0 +1,99 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    177274
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 4070815735,
+  "descTextMapHash": 1879498734,
+  "id": 77274,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7727401,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7727401,
+            0
+          ]
+        }
+      ],
+      "mainId": 77274,
+      "descTextMapHash": 1569013612
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133721061"
+          ]
+        }
+      ],
+      "subId": 7727402,
+      "finishCond": [
+        {
+          "param_str": "Q7727402Suc",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77274,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133721061"
+          ]
+        }
+      ],
+      "descTextMapHash": 4233119484
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7727403,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7727403,
+            0
+          ]
+        }
+      ],
+      "mainId": 77274,
+      "descTextMapHash": 443147108
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7727404,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7727402,
+            0
+          ]
+        }
+      ],
+      "mainId": 77274,
+      "descTextMapHash": 1483166604,
+      "finishParent": true
+    }
+  ]
+}

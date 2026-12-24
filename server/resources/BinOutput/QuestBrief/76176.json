@@ -1,0 +1,126 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 1469920199,
+  "descTextMapHash": 248192646,
+  "id": 76176,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 102
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7617601,
+      "finishCond": [
+        {
+          "param_str": "Q7617601",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 76176,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "610227013",
+            "0"
+          ]
+        }
+      ],
+      "descTextMapHash": 3675830052
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "subId": 7617602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7617602,
+            0
+          ]
+        }
+      ],
+      "mainId": 76176,
+      "descTextMapHash": 2996982708
+    },
+    {
+      "guide": {
+        "guideScene": 102,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "22435"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7617601"
+          ]
+        }
+      ],
+      "subId": 7617603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7617603,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7617603,
+            0
+          ]
+        }
+      ],
+      "mainId": 76176,
+      "descTextMapHash": 1956869956
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7617604,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7617604,
+            0
+          ]
+        }
+      ],
+      "mainId": 76176,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "102",
+            "610227013"
+          ]
+        }
+      ],
+      "descTextMapHash": 4184357612,
+      "finishParent": true
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_FLOWERLAND",
+  "titleTextMapHash": 1950427911,
+  "descTextMapHash": 3146791702,
+  "id": 76121,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "1318"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7612101,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7612101,
+            0
+          ]
+        }
+      ],
+      "mainId": 76121,
+      "npcId": [
+        1318
+      ],
+      "FABHGLLGFHN": "QUEST_SHOW_ON_FOCUS_REQ",
+      "exclusivePlaceList": [
+        36030683
+      ],
+      "descTextMapHash": 4154111716
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "param": [
+          "1318"
+        ]
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7612102,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7612102,
+            0
+          ]
+        }
+      ],
+      "mainId": 76121,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_ACTIVE_DAMSELETTE_FREE_MOON_PHASE"
+        },
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7612101",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        1318
+      ],
+      "exclusivePlaceList": [
+        36030683
+      ],
+      "descTextMapHash": 1992398412,
+      "finishParent": true
+    }
+  ]
+}

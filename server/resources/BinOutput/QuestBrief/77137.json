@@ -1,0 +1,414 @@
+{
+  "rewardIdList": [
+    177137
+  ],
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_THESPIA",
+  "titleTextMapHash": 3138555695,
+  "descTextMapHash": 3836943342,
+  "id": 77137,
+  "subQuests": [
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7713701,
+      "finishCond": [
+        {
+          "param_str": "Q77137011",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77137,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133706005"
+          ]
+        }
+      ],
+      "descTextMapHash": 2398775132
+    },
+    {
+      "guide": {
+        "HBCFHMLPNDB": "MarkSnezThespiaQuestResident",
+        "guideScene": 3,
+        "GNKEAKGMNBN": "MAPMARK",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17326:7842.836,200.813,6517.960]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7713702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7713701,
+            0
+          ]
+        }
+      ],
+      "mainId": 77137,
+      "npcId": [
+        1335
+      ],
+      "exclusivePlaceList": [
+        37060882,
+        37060883
+      ],
+      "descTextMapHash": 948107244
+    },
+    {
+      "guide": {
+        "HBCFHMLPNDB": "MarkSnezThespiaQuestResident",
+        "guideScene": 3,
+        "GNKEAKGMNBN": "MAPMARK",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17327:7852.097,199.442,6495.922]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 3,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7713702"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133706005"
+          ]
+        }
+      ],
+      "subId": 7713703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7713702,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "Q7713703Fail",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_ANY_MANUAL_TRANSPORT",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77137,
+      "npcId": [
+        1335
+      ],
+      "isMpBlock": true,
+      "exclusivePlaceList": [
+        37060882,
+        37060883
+      ],
+      "descTextMapHash": 968216132
+    },
+    {
+      "guide": {
+        "HBCFHMLPNDB": "MarkSnezThespiaQuestResident",
+        "guideScene": 3,
+        "GNKEAKGMNBN": "MAPMARK",
+        "poiPointId": 123010012,
+        "type": "QUEST_GUIDE_LOCATION",
+        "poiRegionId": 12301,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17475:8067.712,104.365,6481.577,0.000,265.453,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 5,
+      "subId": 7713704,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7713704,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7713703,
+            0
+          ]
+        }
+      ],
+      "mainId": 77137,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133706017"
+          ]
+        }
+      ],
+      "npcId": [
+        1335
+      ],
+      "exclusivePlaceList": [
+        37060883
+      ],
+      "descTextMapHash": 4137572260
+    },
+    {
+      "guide": {
+        "HBCFHMLPNDB": "MarkSnezThespiaQuestResident",
+        "guideScene": 3,
+        "GNKEAKGMNBN": "MAPMARK",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "AMCLBMAOELH": "QUEST_GUIDE_IN_SCENE_STYLE_NO_PILLAR",
+        "param": [
+          "[3_18560:8038.508,94.139,6483.858]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "order": 6,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7713704"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        }
+      ],
+      "subId": 7713705,
+      "finishCond": [
+        {
+          "param_str": "Q771370501",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "[3_18560:8038.508,94.139,6483.858]",
+          "type": "QUEST_CONTENT_LEAVE_SCENE_RANGE",
+          "param": [
+            3,
+            50
+          ]
+        }
+      ],
+      "mainId": 77137,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        }
+      ],
+      "npcId": [
+        1335
+      ],
+      "isMpBlock": true,
+      "exclusivePlaceList": [
+        37060883
+      ],
+      "descTextMapHash": 2572526284
+    },
+    {
+      "guide": {
+        "HBCFHMLPNDB": "MarkSnezThespiaQuestResident",
+        "guideScene": 3,
+        "GNKEAKGMNBN": "MAPMARK",
+        "poiPointId": 123010012,
+        "type": "QUEST_GUIDE_LOCATION",
+        "poiRegionId": 12301,
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17328:8061.769,98.193,6481.726,0.000,270.000,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 7,
+      "subId": 7713706,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7713706,
+            0
+          ]
+        }
+      ],
+      "mainId": 77137,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133706017"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7713701",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        1335
+      ],
+      "exclusivePlaceList": [
+        37060883
+      ],
+      "descTextMapHash": 539915156,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "HBCFHMLPNDB": "MarkSnezThespiaQuestResident",
+        "guideScene": 3,
+        "GNKEAKGMNBN": "MAPMARK",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_17475:8067.712,104.365,6481.577,0.000,265.453,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 4,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7713702"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133706005"
+          ]
+        }
+      ],
+      "subId": 7713707,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7713707,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "Q7713707Fail",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_ANY_MANUAL_TRANSPORT",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 77137,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133706005"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        }
+      ],
+      "npcId": [
+        1335
+      ],
+      "isMpBlock": true,
+      "exclusivePlaceList": [
+        37060883,
+        37060882
+      ],
+      "descTextMapHash": 3075763876
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 8,
+      "subId": 7713708,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7713708,
+            0
+          ]
+        }
+      ],
+      "mainId": 77137,
+      "descTextMapHash": 1254270700
+    }
+  ]
+}

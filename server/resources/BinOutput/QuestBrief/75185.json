@@ -1,0 +1,129 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "rewardIdList": [
+    175185
+  ],
+  "type": "WQ",
+  "titleTextMapHash": 2133061415,
+  "descTextMapHash": 1339643398,
+  "id": 75185,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "6345"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7518501,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7518505,
+            0
+          ]
+        }
+      ],
+      "mainId": 75185,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133518011"
+          ]
+        }
+      ],
+      "npcId": [
+        6345
+      ],
+      "descTextMapHash": 2228441948
+    },
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "subId": 7518502,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7518504,
+            0
+          ]
+        }
+      ],
+      "mainId": 75185,
+      "npcId": [
+        6345
+      ],
+      "descTextMapHash": 2327688124,
+      "finishParent": true
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_10860:-3202.813,200.000,10897.860,0.000,43.316,0.000]",
+          "30"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "7518501"
+          ]
+        }
+      ],
+      "subId": 7518503,
+      "finishCond": [
+        {
+          "param_str": "7518503finish",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        },
+        {
+          "param_str": "201",
+          "type": "QUEST_CONTENT_GADGET_STATE_CHANGE",
+          "param": [
+            133518011,
+            11144
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "param_str": "7518503fail",
+          "count": 1,
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "mainId": 75185,
+      "npcId": [
+        6345
+      ],
+      "descTextMapHash": 1423766308
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "rewardIdList": [
+    174066
+  ],
+  "type": "WQ",
+  "chapterId": 10156,
+  "titleTextMapHash": 3243310983,
+  "descTextMapHash": 2907391542,
+  "id": 74066,
+  "subQuests": [
+    {
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7406601,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7406601,
+            0
+          ]
+        }
+      ],
+      "mainId": 74066,
+      "descTextMapHash": 2633692756
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[3_4915:4368.650,124.874,4560.548]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7406602,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7406602,
+            0
+          ]
+        }
+      ],
+      "mainId": 74066,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_VAR",
+          "param": [
+            "0",
+            "0",
+            "74066"
+          ]
+        }
+      ],
+      "descTextMapHash": 3904958060
+    },
+    {
+      "guide": {
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "5202"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7406603,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7406609,
+            0
+          ]
+        }
+      ],
+      "mainId": 74066,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_INC_QUEST_GLOBAL_VAR",
+          "param": [
+            "74025",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        5202
+      ],
+      "descTextMapHash": 1863168652,
+      "finishParent": true
+    }
+  ]
+}

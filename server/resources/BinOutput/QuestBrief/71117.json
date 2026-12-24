@@ -1,0 +1,113 @@
+{
+  "showType": "QUEST_HIDDEN",
+  "type": "WQ",
+  "titleTextMapHash": 2402418631,
+  "descTextMapHash": 3209688806,
+  "id": 71117,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 3,
+        "param": [
+          "30"
+        ]
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7111701,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7111704,
+            0
+          ]
+        }
+      ],
+      "mainId": 71117,
+      "DMCMNPLMCKL": "QUEST_HIDDEN",
+      "descTextMapHash": 2229646116
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "type": "QUEST_GUIDE_LOCATION",
+        "param": [
+          "[3_311500098:2648.014,348.100,2255.397]",
+          "30"
+        ]
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 2,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7111702,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_ITEM_GIVING",
+          "param": [
+            7111702,
+            0
+          ]
+        }
+      ],
+      "mainId": 71117,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133115090"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_DEACTIVE_ITEM_GIVING",
+          "param": [
+            "7111702"
+          ]
+        }
+      ],
+      "descTextMapHash": 3961661972
+    },
+    {
+      "guide": {
+        "autoGuide": "QUEST_GUIDE_AUTO_ENABLE",
+        "guideScene": 3,
+        "type": "QUEST_GUIDE_NPC",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "21312"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 3,
+      "showGuide": "QUEST_GUIDE_ITEM_DISABLE",
+      "subId": 7111703,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7111703,
+            0
+          ]
+        }
+      ],
+      "mainId": 71117,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133115090"
+          ]
+        }
+      ],
+      "descTextMapHash": 1191484356,
+      "finishParent": true
+    }
+  ]
+}

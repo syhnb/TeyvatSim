@@ -1,0 +1,187 @@
+{
+  "rewardIdList": [
+    177684
+  ],
+  "LCBNMMFPDFH": true,
+  "type": "WQ",
+  "HGFFNBIGPJK": true,
+  "mainQuestTag": "MAINQUEST_TAG_SNEZ_QUEEN",
+  "titleTextMapHash": 3785923295,
+  "descTextMapHash": 4277191638,
+  "id": 77684,
+  "subQuests": [
+    {
+      "guide": {
+        "guideScene": 1162,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[1162_196:0.041,0.568,-35.243,0.000,188.891,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "showType": "QUEST_HIDDEN",
+      "order": 1,
+      "subId": 7768401,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7768401,
+            0
+          ]
+        }
+      ],
+      "mainId": 77684,
+      "npcId": [
+        1339,
+        7808
+      ],
+      "FABHGLLGFHN": "QUEST_SHOW_ON_FOCUS_REQ",
+      "descTextMapHash": 2975870820
+    },
+    {
+      "guide": {
+        "guideScene": 1163,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[1163_23:420.013,10.229,-349.592,0.000,181.591,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 2,
+      "subId": 7768402,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7768402,
+            0
+          ]
+        }
+      ],
+      "mainId": 77684,
+      "descTextMapHash": 2490750620
+    },
+    {
+      "guide": {
+        "guideScene": 1163,
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "param": [
+          "[1163_25:419.931,10.237,-352.076,0.000,271.568,0.000]"
+        ],
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT"
+      },
+      "isRewind": true,
+      "order": 3,
+      "subId": 7768403,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            7768403,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7768404,
+            3
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7768405,
+            3
+          ]
+        }
+      ],
+      "mainId": 77684,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7768403",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 1859417716,
+      "finishParent": true
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 4,
+      "subId": 7768404,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7768404,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7768405,
+            3
+          ]
+        }
+      ],
+      "mainId": 77684,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7768402",
+            "1"
+          ]
+        }
+      ],
+      "descTextMapHash": 1315512108
+    },
+    {
+      "showType": "QUEST_HIDDEN",
+      "order": 5,
+      "subId": 7768405,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            7768405,
+            0
+          ]
+        }
+      ],
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            7768404,
+            3
+          ]
+        }
+      ],
+      "mainId": 77684,
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "7768402",
+            "2"
+          ]
+        }
+      ],
+      "descTextMapHash": 2589273676
+    }
+  ]
+}
