@@ -1,0 +1,106 @@
+{
+  "id": 6021,
+  "showRedPoint": true,
+  "descTextMapHash": 1750553350,
+  "luaPath": "Actor/Quest/AQ6021",
+  "activeMode": "PLAY_MODE_SINGLE",
+  "subQuests": [
+    {
+      "isRewind": true,
+      "descTextMapHash": 3253588796,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602101,
+            0
+          ]
+        }
+      ],
+      "order": 1,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_NPC",
+        "guideScene": 3,
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+        "param": [
+          "1316"
+        ]
+      },
+      "subId": 602101,
+      "mainId": 6021
+    },
+    {
+      "finishParent": true,
+      "isRewind": true,
+      "descTextMapHash": 2148067228,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602102,
+            0
+          ]
+        }
+      ],
+      "order": 2,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_NPC",
+        "guideScene": 3,
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+        "param": [
+          "1080"
+        ]
+      },
+      "subId": 602102,
+      "mainId": 6021
+    }
+  ],
+  "talks": [
+    {
+      "id": 602101,
+      "beginCond": [
+        {
+          "param": [
+            "602101",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        1316
+      ],
+      "initDialog": 60210101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "questId": 6021,
+      "assetIndex": "1231810109764209481",
+      "priority": 5
+    },
+    {
+      "id": 602102,
+      "beginCond": [
+        {
+          "param": [
+            "602102",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        1080
+      ],
+      "initDialog": 60210201,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "questId": 6021,
+      "assetIndex": "1648142341388503191",
+      "priority": 5
+    }
+  ],
+  "titleTextMapHash": 4089889447,
+  "OJNIGOBFDKE": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY"
+}

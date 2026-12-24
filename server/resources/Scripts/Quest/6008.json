@@ -1,0 +1,269 @@
+{
+  "AFLMHEOPFDK": true,
+  "id": 6008,
+  "showRedPoint": true,
+  "descTextMapHash": 2299221894,
+  "luaPath": "Actor/Quest/AQ6008",
+  "activeMode": "PLAY_MODE_SINGLE",
+  "rewardIdList": [
+    106008
+  ],
+  "freeStyleDic": {
+    "1315": [
+      1340
+    ],
+    "1318": [
+      5000
+    ]
+  },
+  "subQuests": [
+    {
+      "isRewind": true,
+      "descTextMapHash": 3091482316,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            600801,
+            0
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_DEL_ALL_SPECIFIC_PACK_ITEM",
+          "param": [
+            "121311"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133606170"
+          ]
+        }
+      ],
+      "npcId": [
+        1315
+      ],
+      "order": 1,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_NPC",
+        "guideScene": 3,
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+        "param": [
+          "1315"
+        ]
+      },
+      "exclusivePlaceList": [
+        36060659
+      ],
+      "subId": 600801,
+      "mainId": 6008
+    },
+    {
+      "finishParent": true,
+      "isRewind": true,
+      "descTextMapHash": 1287130764,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            600804,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            600803,
+            3
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "600803",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_POINT",
+          "param": [
+            "3",
+            "1664"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133606237"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_OPEN_STATE_V2",
+          "param": [
+            "6001",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        1318
+      ],
+      "order": 2,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_NPC",
+        "guideScene": 3,
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+        "param": [
+          "1318"
+        ]
+      },
+      "exclusivePlaceList": [
+        36030683
+      ],
+      "subId": 600802,
+      "mainId": 6008
+    },
+    {
+      "descTextMapHash": 1497995884,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            600803,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            600804,
+            0
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_MODIFY_WEATHER_AREA",
+          "param": [
+            "6309;6321;6322",
+            "0;1;0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133606237"
+          ]
+        }
+      ],
+      "npcId": [
+        1318
+      ],
+      "order": 3,
+      "exclusivePlaceList": [
+        36030683
+      ],
+      "showType": "QUEST_HIDDEN",
+      "subId": 600803,
+      "mainId": 6008
+    }
+  ],
+  "chapterId": 1601,
+  "IPBLOMBBBDK": true,
+  "resId": 1036,
+  "suggestTrackMainQuestList": [
+    6009
+  ],
+  "talks": [
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 600801,
+      "beginCond": [
+        {
+          "param": [
+            "600801",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[3_11735:1939.338,236.522,10535.540,0.000,38.492,0.000]",
+        "[3_13016:1939.282,236.575,10533.080]",
+        "[3_13017:1936.967,236.524,10534.580]",
+        "[3_13018:1938.221,236.617,10539.700,0.000,180.000,0.000]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1315
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6008/Q600801",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "initDialog": 60080101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "questId": 6008,
+      "assetIndex": "18254561824431909360",
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 600802,
+      "beginCond": [
+        {
+          "param": [
+            "600802",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[3_11739:2143.145,109.201,11210.940,359.932,232.280,2.410]",
+        "[3_13019:2139.555,108.932,11209.020,0.000,60.000,0.000]",
+        "[3_13020:2138.688,108.819,11210.570,0.000,70.000,0.000]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1318
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6008/Q600802",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "initDialog": 60080201,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "questId": 6008,
+      "assetIndex": "14785642735530744671",
+      "priority": 5,
+      "nextTalks": [
+        600804
+      ]
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 600804,
+      "param": [
+        "[3_11739:2143.145,109.201,11210.940,359.932,232.280,2.410]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1318
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6008/Q600804",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "initDialog": 60080401,
+      "questId": 6008,
+      "assetIndex": "15327608053567481248",
+      "priority": 5
+    }
+  ],
+  "titleTextMapHash": 313567991,
+  "series": 1601,
+  "OJNIGOBFDKE": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY"
+}

@@ -1,0 +1,79 @@
+{
+  "id": 6030,
+  "showRedPoint": true,
+  "descTextMapHash": 178225710,
+  "luaPath": "Actor/Quest/AQ6030",
+  "subQuests": [
+    {
+      "isRewind": true,
+      "descTextMapHash": 2422165188,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE",
+          "param": [
+            20320,
+            0
+          ]
+        }
+      ],
+      "order": 1,
+      "showType": "QUEST_HIDDEN",
+      "subId": 603001,
+      "mainId": 6030
+    },
+    {
+      "finishParent": true,
+      "isRewind": true,
+      "descTextMapHash": 1805294492,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20320,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_ENTER_MY_WORLD_SCENE",
+          "param": [
+            3,
+            0
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            602613,
+            3
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        }
+      ],
+      "order": 2,
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "603001"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNLOCK_MIRROR_AVATAR_TEAM"
+        }
+      ],
+      "showType": "QUEST_HIDDEN",
+      "subId": 603002,
+      "mainId": 6030
+    }
+  ],
+  "IPBLOMBBBDK": true,
+  "showType": "QUEST_HIDDEN",
+  "titleTextMapHash": 1927179175,
+  "OJNIGOBFDKE": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY"
+}

@@ -1,0 +1,1404 @@
+{
+  "AFLMHEOPFDK": true,
+  "id": 6024,
+  "showRedPoint": true,
+  "descTextMapHash": 2086161286,
+  "luaPath": "Actor/Quest/AQ6024",
+  "activeMode": "PLAY_MODE_SINGLE",
+  "forcePreloadLuaList": [
+    "433309982132518048"
+  ],
+  "rewardIdList": [
+    106024
+  ],
+  "preloadLuaList": [
+    "10003518977809078663",
+    "11820251072978608798",
+    "13319804368075858377"
+  ],
+  "dialogList": [
+    {
+      "id": 60241202,
+      "talkContentTextMapHash": 3382676274,
+      "talkRole": {
+        "type": "TALK_ROLE_BLACK_SCREEN"
+      }
+    },
+    {
+      "id": 60249905,
+      "talkContentTextMapHash": 3046767274,
+      "talkRole": {
+        "type": "TALK_ROLE_BLACK_SCREEN"
+      }
+    }
+  ],
+  "freeStyleDic": {
+    "1310": [
+      1220
+    ],
+    "1312": [
+      1340
+    ]
+  },
+  "subQuests": [
+    {
+      "isRewind": true,
+      "descTextMapHash": 3065004884,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE",
+          "param": [
+            20296,
+            0
+          ]
+        }
+      ],
+      "npcId": [
+        1310,
+        1312,
+        1318,
+        1315
+      ],
+      "order": 1,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideScene": 3,
+        "poiPointId": 102010003,
+        "poiRegionId": 10201,
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+        "NMCMDCCFBJN": "QUEST_GUIDE_IN_SCENE_STYLE_NO_PILLAR",
+        "param": [
+          "[3_360300038:2105.123,226.895,10781.550,0.000,340.695,0.000]"
+        ]
+      },
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "subId": 602401,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "isMpBlock": true,
+      "descTextMapHash": 2404977556,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20296,
+            0
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602403,
+            0
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "20296",
+            "220296017"
+          ]
+        }
+      ],
+      "npcId": [
+        1310,
+        1312,
+        1322,
+        1318,
+        1315
+      ],
+      "order": 2,
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "602401"
+          ]
+        }
+      ],
+      "subId": 602402,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "isMpBlock": true,
+      "descTextMapHash": 2850993140,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20296,
+            0
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param_str": "602403",
+          "count": 1,
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "npcId": [
+        1310,
+        1312,
+        1318,
+        1315
+      ],
+      "order": 3,
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "602401"
+          ]
+        }
+      ],
+      "subId": 602403,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "isMpBlock": true,
+      "descTextMapHash": 1566617380,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20296,
+            0
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602404,
+            0
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "20296",
+            "220296008"
+          ]
+        }
+      ],
+      "npcId": [
+        1322,
+        1310,
+        1312,
+        1318,
+        1315
+      ],
+      "order": 4,
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "602401"
+          ]
+        }
+      ],
+      "subId": 602404,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "isMpBlock": true,
+      "descTextMapHash": 4166404028,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20296,
+            0
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602405,
+            0
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "20296",
+            "220296002"
+          ]
+        }
+      ],
+      "npcId": [
+        1312,
+        1310,
+        1318,
+        1322,
+        1315
+      ],
+      "order": 6,
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "602401"
+          ]
+        }
+      ],
+      "subId": 602405,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "isMpBlock": true,
+      "descTextMapHash": 1947544220,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20296,
+            0
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_LUA_NOTIFY",
+          "param_str": "602406",
+          "count": 1,
+          "param": [
+            0,
+            0
+          ]
+        }
+      ],
+      "npcId": [
+        1310,
+        1312,
+        1318,
+        1315
+      ],
+      "order": 7,
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "602401"
+          ]
+        }
+      ],
+      "subId": 602406,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "isMpBlock": true,
+      "descTextMapHash": 2312964852,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20296,
+            0
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            602407,
+            0
+          ]
+        }
+      ],
+      "npcId": [
+        1310,
+        1312,
+        1318,
+        1315
+      ],
+      "order": 8,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideScene": 20296,
+        "guideStyle": "QUEST_GUIDE_STYLE_TARGET",
+        "param": [
+          "[20296_21:790.697,303.557,247.973,0.000,270.842,0.000]"
+        ]
+      },
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "602401"
+          ]
+        }
+      ],
+      "subId": 602407,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "isMpBlock": true,
+      "descTextMapHash": 329146044,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_LEAVE_SCENE",
+          "param": [
+            20296,
+            0
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602406,
+            0
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_LOCK_POINT",
+          "param": [
+            "3",
+            "1836"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_OPEN_STATE_V2",
+          "param": [
+            "6002",
+            "0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP",
+          "param": [
+            "133603048"
+          ]
+        }
+      ],
+      "npcId": [
+        1310,
+        1312,
+        1322,
+        1318,
+        1315
+      ],
+      "order": 9,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideScene": 20296,
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT",
+        "param": [
+          "[20296_1:128.524,28.074,851.809,0.000,89.461,0.000]"
+        ]
+      },
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "failExec": [
+        {
+          "type": "QUEST_EXEC_ROLLBACK_QUEST",
+          "param": [
+            "602401"
+          ]
+        }
+      ],
+      "subId": 602408,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "failCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            602405,
+            3
+          ]
+        }
+      ],
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_QUEST_VAR_EQUAL",
+          "param": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_VAR_EQUAL",
+          "param": [
+            1,
+            1
+          ]
+        }
+      ],
+      "order": 5,
+      "showType": "QUEST_HIDDEN",
+      "subId": 602409,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "descTextMapHash": 706243324,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602410,
+            0
+          ]
+        }
+      ],
+      "FGIFPGHMFJE": "QUEST_HIDDEN",
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_SET_QUEST_GLOBAL_VAR",
+          "param": [
+            "602401,601201",
+            "1,1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_OPEN_STATE_V2",
+          "param": [
+            "6001",
+            "1"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_REFRESH_GROUP_SUITE",
+          "param": [
+            "3",
+            "133606262,2"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_MODIFY_WEATHER_AREA",
+          "param": [
+            "6309;6321;6322",
+            "0;1;0"
+          ]
+        },
+        {
+          "type": "QUEST_EXEC_SET_OPEN_STATE_V2",
+          "param": [
+            "6002",
+            "1"
+          ]
+        }
+      ],
+      "npcId": [
+        1318,
+        1315
+      ],
+      "order": 10,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideScene": 3,
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT",
+        "param": [
+          "[3_360300043:2135.261,108.889,11207.900,0.000,69.171,0.000]"
+        ]
+      },
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "subId": 602410,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "descTextMapHash": 2691325884,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602411,
+            0
+          ]
+        }
+      ],
+      "FGIFPGHMFJE": "QUEST_HIDDEN",
+      "npcId": [
+        1318,
+        1315
+      ],
+      "order": 12,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideScene": 3,
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT",
+        "param": [
+          "[3_360300043:2135.261,108.889,11207.900,0.000,69.171,0.000]"
+        ]
+      },
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "subId": 602411,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "descTextMapHash": 1799109580,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_COMPLETE_TALK",
+          "param": [
+            602412,
+            0
+          ]
+        }
+      ],
+      "FGIFPGHMFJE": "QUEST_HIDDEN",
+      "npcId": [
+        1318,
+        1315
+      ],
+      "order": 13,
+      "guide": {
+        "guideLayer": "QUEST_GUIDE_LAYER_SCENE",
+        "type": "QUEST_GUIDE_LOCATION",
+        "guideScene": 3,
+        "guideStyle": "QUEST_GUIDE_STYLE_POINT",
+        "param": [
+          "[3_360600061:1896.457,200.238,10893.540,0.000,231.195,0.000]"
+        ]
+      },
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "subId": 602412,
+      "mainId": 6024
+    },
+    {
+      "isRewind": true,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            602413,
+            0
+          ]
+        },
+        {
+          "type": "QUEST_CONTENT_QUEST_STATE_EQUAL",
+          "param": [
+            602410,
+            3
+          ]
+        }
+      ],
+      "finishExec": [
+        {
+          "type": "QUEST_EXEC_NOTIFY_GROUP_LUA",
+          "param": [
+            "3",
+            "133606261"
+          ]
+        }
+      ],
+      "order": 11,
+      "showType": "QUEST_HIDDEN",
+      "subId": 602413,
+      "mainId": 6024
+    },
+    {
+      "finishParent": true,
+      "isRewind": true,
+      "finishCond": [
+        {
+          "type": "QUEST_CONTENT_FINISH_PLOT",
+          "param": [
+            602414,
+            0
+          ]
+        }
+      ],
+      "FGIFPGHMFJE": "QUEST_HIDDEN",
+      "npcId": [
+        1315
+      ],
+      "order": 14,
+      "exclusivePlaceList": [
+        36030683,
+        12050002
+      ],
+      "showType": "QUEST_HIDDEN",
+      "subId": 602414,
+      "mainId": 6024
+    }
+  ],
+  "chapterId": 1606,
+  "IPBLOMBBBDK": true,
+  "resId": 1039,
+  "suggestTrackMainQuestList": [
+    6027
+  ],
+  "NCABMAHBDHJ": {
+    "KODEEJJACFG": {
+      "602404": {
+        "LCHEONDHIPE": [
+          [
+            {
+              "$type": "HFKEJANIKKI",
+              "camPosOffset": {
+                "x": 538.18701171875,
+                "y": 179.92300415039062,
+                "z": 267.48199462890625
+              },
+              "camForwardTargetOffset": {
+                "_elevMaxValue": 50,
+                "_elevMinValue": -50,
+                "_poleMaxValue": 50,
+                "_poleMinValue": -50
+              },
+              "cameraBlendType": "EaseInOutCubic",
+              "BPFHDJDMEJM": {
+                "duration": 1
+              },
+              "CAGKLEIOBHN": -1,
+              "delayTime": 0.25,
+              "needZAxisRotate": true,
+              "lerpPattern": 6,
+              "camFov": 30,
+              "closeTreeLeafDither": true,
+              "cutFrameTrans": {
+                "x": 537.1920166015625,
+                "y": 179.90899658203125,
+                "z": 267.5820007324219
+              },
+              "_actionId": 200,
+              "duration": 0.5,
+              "_flag": 67108864,
+              "type": "CAMERA_MOVE"
+            },
+            {
+              "$type": "HFKEJANIKKI",
+              "camPosOffset": {
+                "x": 538.1849975585938,
+                "y": 180.00399780273438,
+                "z": 267.47698974609375
+              },
+              "camForwardTargetOffset": {
+                "_elevMaxValue": 50,
+                "_elevMinValue": -50,
+                "_poleMaxValue": 50,
+                "_poleMinValue": -50
+              },
+              "cameraBlendType": "EaseOutQuad",
+              "BPFHDJDMEJM": {
+                "duration": 1
+              },
+              "CAGKLEIOBHN": -1,
+              "delayTime": 0.10000000149011612,
+              "needZAxisRotate": true,
+              "camFov": 30,
+              "closeTreeLeafDither": true,
+              "cutFrameTrans": {
+                "x": 537.1900024414062,
+                "y": 179.99000549316406,
+                "z": 267.5780029296875
+              },
+              "_actionId": 201,
+              "duration": 5,
+              "_flag": 67108864,
+              "type": "CAMERA_MOVE"
+            },
+            {
+              "$type": "MoleMole.Config.ConfigTimeProtectAction",
+              "_actionId": 104,
+              "duration": 1,
+              "type": "TIME_PROTECT"
+            }
+          ]
+        ]
+      },
+      "602405": {
+        "LCHEONDHIPE": [
+          [
+            {
+              "$type": "HFKEJANIKKI",
+              "camPosOffset": {
+                "x": 698.6909790039062,
+                "y": 309.3710021972656,
+                "z": 249.60000610351562
+              },
+              "camForwardTargetOffset": {
+                "_elevMaxValue": 50,
+                "_elevMinValue": -50,
+                "_poleMaxValue": 50,
+                "_poleMinValue": -50
+              },
+              "cameraBlendType": "EaseInOutCubic",
+              "BPFHDJDMEJM": {
+                "duration": 1
+              },
+              "CAGKLEIOBHN": -1,
+              "delayTime": 0.25,
+              "needZAxisRotate": true,
+              "lerpPattern": 6,
+              "camFov": 45,
+              "closeTreeLeafDither": true,
+              "cutFrameTrans": {
+                "x": 697.7020263671875,
+                "y": 309.2279968261719,
+                "z": 249.6439971923828
+              },
+              "_actionId": 142,
+              "duration": 0.5,
+              "_flag": 67108864,
+              "type": "CAMERA_MOVE"
+            },
+            {
+              "$type": "HFKEJANIKKI",
+              "camPosOffset": {
+                "x": 698.0330200195312,
+                "y": 313.9620056152344,
+                "z": 249.7030029296875
+              },
+              "camForwardTargetOffset": {
+                "_elevMaxValue": 50,
+                "_elevMinValue": -50,
+                "_poleMaxValue": 50,
+                "_poleMinValue": -50
+              },
+              "cameraBlendType": "EaseOutQuad",
+              "BPFHDJDMEJM": {
+                "duration": 1
+              },
+              "CAGKLEIOBHN": -1,
+              "delayTime": 0.10000000149011612,
+              "needZAxisRotate": true,
+              "camFov": 45,
+              "closeTreeLeafDither": true,
+              "cutFrameTrans": {
+                "x": 697.0440063476562,
+                "y": 313.8190002441406,
+                "z": 249.74400329589844
+              },
+              "_actionId": 143,
+              "duration": 3.1389999389648438,
+              "_flag": 67108864,
+              "type": "CAMERA_MOVE"
+            },
+            {
+              "$type": "MoleMole.Config.ConfigTimeProtectAction",
+              "_actionId": 104,
+              "duration": 1,
+              "type": "TIME_PROTECT"
+            }
+          ]
+        ]
+      },
+      "602406": {
+        "LCHEONDHIPE": [
+          [
+            {
+              "$type": "HFKEJANIKKI",
+              "camPosOffset": {
+                "x": 177.16600036621094,
+                "y": 45.37900161743164,
+                "z": 849.6190185546875
+              },
+              "camForwardTargetOffset": {
+                "_elevMaxValue": 50,
+                "_elevMinValue": -50,
+                "_poleMaxValue": 50,
+                "_poleMinValue": -50
+              },
+              "cameraBlendType": "EaseInOutCubic",
+              "BPFHDJDMEJM": {
+                "duration": 1
+              },
+              "CAGKLEIOBHN": -1,
+              "delayTime": 0.25,
+              "needZAxisRotate": true,
+              "rotateAngle": 339.5780029296875,
+              "lerpPattern": 6,
+              "camFov": 45,
+              "closeTreeLeafDither": true,
+              "cutFrameTrans": {
+                "x": 176.31300354003906,
+                "y": 44.882999420166016,
+                "z": 849.4550170898438
+              },
+              "_actionId": 960,
+              "duration": 0.5,
+              "_flag": 67108864,
+              "type": "CAMERA_MOVE"
+            },
+            {
+              "$type": "HFKEJANIKKI",
+              "camPosOffset": {
+                "x": 177.4250030517578,
+                "y": 45.02799987792969,
+                "z": 848.041015625
+              },
+              "camForwardTargetOffset": {
+                "_elevMaxValue": 50,
+                "_elevMinValue": -50,
+                "_poleMaxValue": 50,
+                "_poleMinValue": -50
+              },
+              "cameraBlendType": "Linear",
+              "BPFHDJDMEJM": {
+                "duration": 1
+              },
+              "CAGKLEIOBHN": -1,
+              "delayTime": 0.10000000149011612,
+              "needZAxisRotate": true,
+              "rotateAngle": 339.4739990234375,
+              "camFov": 45,
+              "closeTreeLeafDither": true,
+              "cutFrameTrans": {
+                "x": 176.64100646972656,
+                "y": 44.52399826049805,
+                "z": 847.677001953125
+              },
+              "_actionId": 961,
+              "duration": 3,
+              "_flag": 67108864,
+              "type": "CAMERA_MOVE"
+            },
+            {
+              "$type": "MoleMole.Config.ConfigTimeProtectAction",
+              "_actionId": 104,
+              "duration": 1,
+              "type": "TIME_PROTECT"
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "talks": [
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602401,
+      "beginCond": [
+        {
+          "param": [
+            "602401",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        1312
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602401",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60240101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "13945999199879911706",
+      "lowPriority": true,
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602402,
+      "beginCond": [
+        {
+          "param": [
+            "602401",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        1310
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602402",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60240201,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "3238395783026473795",
+      "lowPriority": true,
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602403,
+      "beginCond": [
+        {
+          "param": [
+            "602402",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[20296_11:94.059,124.796,152.664]",
+        "[20296_12:98.524,124.797,152.866]",
+        "[20296_3:96.356,120.319,128.766,0.000,358.807,0.000]",
+        "[20296_4:97.455,124.750,152.892,0.000,340.583,0.000]",
+        "[20296_5:95.187,124.740,152.712]",
+        "[20296_6:100.643,124.770,161.927,0.000,90.262,0.000]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1322
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602403",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60240301,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "7092772040509849969",
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602404,
+      "beginCond": [
+        {
+          "param": [
+            "602404",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[20296_15:528.105,178.357,268.344,0.000,85.728,0.000]",
+        "[20296_16:528.224,178.254,267.249,0.000,82.897,0.000]",
+        "[20296_17:528.280,178.200,266.035,0.000,90.575,0.000]",
+        "[20296_18:528.222,178.255,264.897,0.000,87.824,0.000]",
+        "[20296_19:528.205,178.236,263.850,0.000,85.909,0.000]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1322
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602404",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60240401,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "3483856207345785551",
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602405,
+      "beginCond": [
+        {
+          "param": [
+            "602405",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[20296_32:725.271,281.830,248.237,0.000,272.052,0.000]",
+        "[20296_33:723.838,281.802,248.140,0.000,89.464,0.000]",
+        "[20296_34:723.923,281.808,246.851,0.000,88.921,0.000]",
+        "[20296_35:723.909,281.775,249.839,0.000,95.975,0.000]",
+        "[20296_36:724.068,281.787,245.611,0.000,72.254,0.000]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1322
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602405",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60240501,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "11541528078583705774",
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602406,
+      "beginCond": [
+        {
+          "param": [
+            "602408",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[20296_21:790.697,303.557,247.973,0.000,270.842,0.000]",
+        "[20296_22:131.283,28.026,851.777,0.000,87.340,0.000]",
+        "[20296_23:131.334,28.026,852.559,0.000,91.504,0.000]",
+        "[20296_24:131.357,28.026,850.890,0.000,83.854,0.000]",
+        "[20296_25:131.226,28.077,853.338,0.000,95.786,0.000]",
+        "[20296_26:110.980,27.455,851.694,0.000,78.962,0.000]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1322
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602406",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60240601,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "15199087939402042624",
+      "priority": 5
+    },
+    {
+      "id": 602409,
+      "beginCond": [
+        {
+          "param": [
+            "602410",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "activeMode": "PLAY_MODE_SINGLE",
+      "initDialog": 60240901,
+      "questId": 6024,
+      "assetIndex": "12505177180238254739",
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602410,
+      "beginCond": [
+        {
+          "param": [
+            "602410",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[3_360300044:2138.876,108.751,11209.740,0.000,237.476,0.000]",
+        "[3_360300045:2137.612,108.782,11207.180,0.000,38.086,0.000]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        16186
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602410",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60241001,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "lockGameTime": true,
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "7743923230202711968",
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602411,
+      "beginCond": [
+        {
+          "param": [
+            "602411",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[3_360300044:2138.876,108.751,11209.740,0.000,237.476,0.000]",
+        "[3_360300045:2137.612,108.782,11207.180,0.000,38.086,0.000]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1318
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602411",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60241101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "lockGameTime": true,
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "15763523345512241156",
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602412,
+      "beginCond": [
+        {
+          "param": [
+            "602412",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "param": [
+        "[3_360600062:1895.837,200.252,10892.640,0.000,229.162,0.000]",
+        "[3_360600063:1894.706,200.304,10890.440,0.000,26.209,0.000]",
+        "[3_360600064:1893.654,200.278,10891.010,0.000,30.176,0.000]",
+        "[3_360600065:1894.844,200.260,10893.540,0.000,215.913,0.000]",
+        "[3_360600066:1892.953,200.302,10888.780,0.000,22.593,0.000]",
+        "[3_360600067:1892.028,200.294,10889.700,0.000,49.545,0.000]",
+        "[3_360600068:1893.820,200.297,10893.940,0.000,192.163,0.000]",
+        "[3_360600069:1895.849,200.351,10890.660]"
+      ],
+      "isRewind": true,
+      "npcId": [
+        1318
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602412",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60241201,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "lockGameTime": true,
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "14413435486439135106",
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602450,
+      "beginCond": [
+        {
+          "param": [
+            "602403",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        15963
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602450",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60245001,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "11425737660417783996",
+      "lowPriority": true,
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602451,
+      "beginCond": [
+        {
+          "param": [
+            "602403",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        15964
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602451",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60245101,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "4237410804145892064",
+      "lowPriority": true,
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602452,
+      "beginCond": [
+        {
+          "param": [
+            "602405",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        16096
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602452",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "GEFMEJAOAMA": true,
+      "initDialog": 60245201,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "7368306543092073325",
+      "lowPriority": true,
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602453,
+      "beginCond": [
+        {
+          "param": [
+            "602405",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        15965,
+        15966
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602453",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "finishExec": [
+        {
+          "type": "TALK_EXEC_SET_QUEST_VAR",
+          "param": [
+            "0",
+            "1",
+            "6024"
+          ]
+        }
+      ],
+      "GEFMEJAOAMA": true,
+      "initDialog": 60245301,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "11561842983112033755",
+      "lowPriority": true,
+      "priority": 5
+    },
+    {
+      "heroTalk": "TALK_HERO_MAIN",
+      "id": 602454,
+      "beginCond": [
+        {
+          "param": [
+            "602405",
+            "2"
+          ],
+          "type": "QUEST_COND_STATE_EQUAL"
+        }
+      ],
+      "isRewind": true,
+      "npcId": [
+        15967,
+        15968
+      ],
+      "performCfg": "QuestDialogue/AQ/NodKrai_6024/Q602454",
+      "activeMode": "PLAY_MODE_SINGLE",
+      "finishExec": [
+        {
+          "type": "TALK_EXEC_SET_QUEST_VAR",
+          "param": [
+            "1",
+            "1",
+            "6024"
+          ]
+        }
+      ],
+      "GEFMEJAOAMA": true,
+      "initDialog": 60245401,
+      "beginWay": "TALK_BEGIN_MANUAL",
+      "forceNpcNotDestroy": true,
+      "questId": 6024,
+      "assetIndex": "6223517661329341256",
+      "lowPriority": true,
+      "priority": 5
+    }
+  ],
+  "titleTextMapHash": 2937537415,
+  "series": 6024,
+  "OJNIGOBFDKE": "QUEST_PAUSE_RES_DESTROY_CLIENT_ONLY"
+}
