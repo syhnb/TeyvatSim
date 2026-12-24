@@ -26,7 +26,7 @@ TeyvatSim（提瓦特模拟）是一个面向原神 7.3.0 的学习型服务端�
 
 ## 快速开始
 
-1. 准备完整的 `TeyvatSim.jar`、`resources/` 与 `runtime/` 目录（因体积超过 GitHub 单文件/仓库建议限制，未直接提交到仓库，请通过 Releases 或本地部署获取）。
+1. 准备完整的 `TeyvatSim.jar` 与 `runtime/` 目录（因体积超过 GitHub 单文件/仓库建议限制，未直接提交到仓库，请通过 Releases 或本地部署获取）；`server/resources/` 已随仓库提交。
 2. 双击 **`启动.bat`**：自动启动内置 MongoDB 与 TeyvatSim 服务端。
 3. 等待日志出现「加载完成！输入 "help" 查看命令列表」。
 4. 控制台输入 `help` 查看命令，输入 `stop` 优雅停服。
@@ -50,7 +50,7 @@ TeyvatSim（提瓦特模拟）是一个面向原神 7.3.0 的学习型服务端�
     ├── plugins/             ← OpenChat / OpenCommand 插件
     ├── rewards/             ← 掉落表
     ├── GM Handbook/         ← GM 指令手册
-    ├── resources/           ← 运行时资源（本地部署，不入库）
+    ├── resources/           ← 运行时资源（随仓库提交，TextMapTH.json 使用 Git LFS）
     ├── data/                ← 公告与运行数据（hk4e 大文件不入库）
     └── Cultivation/         ← 本地客户端工具（不入库）
 ```
@@ -66,10 +66,11 @@ TeyvatSim（提瓦特模拟）是一个面向原神 7.3.0 的学习型服务端�
 
 ## 关于仓库
 
+仓库已包含 `server/resources/` 运行时资源（约 2.77 GB、86,762 个文件）；其中 `server/resources/TextMap/TextMapTH.json` 超过 GitHub 100 MB 单文件限制，使用 Git LFS 存储，克隆后请执行 `git lfs pull`。
+
 为了控制仓库体积并避免泄露本地密钥，以下内容已通过 `.gitignore` 排除，不随源码提交：
 
 - `runtime/`（Java / MongoDB 运行时、MongoDB 数据）
-- `server/resources/`（约 2.8 GB 运行时资源）
 - `server/TeyvatSim.jar`（约 147 MB，超过 GitHub 普通文件限制）
 - `server/cache/`、`server/logs/`、`server/data/hk4e/`
 - `server/config.json`、`server/config.json.portable`、`server/keys/`
